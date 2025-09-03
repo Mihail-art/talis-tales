@@ -1,0 +1,371 @@
+# Translation of Plugins - WP Fastest Cache - Stable (latest release) in Ukrainian
+# This file is distributed under the same license as the Plugins - WP Fastest Cache - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2022-09-02 12:04:55+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n % 10 == 1 && n % 100 != 11) ? 0 : ((n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14)) ? 1 : 2);\n"
+"X-Generator: GlotPress/4.0.0-alpha.4\n"
+"Language: uk_UA\n"
+"Project-Id-Version: Plugins - WP Fastest Cache - Stable (latest release)\n"
+
+#: templates/toolbar_settings.php:71
+msgid "Save"
+msgstr "Зберегти"
+
+#: templates/toolbar_settings.php:68
+msgid "Cancel"
+msgstr "Скасувати"
+
+#: inc/admin-toolbar.php:74 inc/admin-toolbar.php:106
+msgid "Clear Cache of All Sites"
+msgstr "Очистити кеш-пам’ять усіх сайтів"
+
+#: wpFastestCache.php:407
+msgid "<a href=\"%s\">Settings</a>"
+msgstr "<a href=\"%s\">Налаштування</a>"
+
+#: inc/column.php:15
+msgid "Clear Cache"
+msgstr "Очистити кеш"
+
+#: inc/admin.php:1876 templates/exclude.php:98 templates/preload.php:44
+msgid "Posts"
+msgstr "Записи"
+
+#: inc/admin.php:1877 templates/exclude.php:99 templates/preload.php:52
+msgid "Pages"
+msgstr "Сторінки"
+
+#: inc/admin.php:1875 templates/exclude.php:100
+msgid "Archives"
+msgstr "Архіви"
+
+#: inc/admin.php:1878 templates/exclude.php:101 templates/preload.php:60
+msgid "Attachments"
+msgstr "Вкладення"
+
+#: inc/admin.php:1560 inc/admin.php:1879 templates/exclude.php:105
+#: templates/timeout.php:97
+msgid "Starts With"
+msgstr "Починається з"
+
+#: inc/admin.php:1561 inc/admin.php:1880 templates/exclude.php:106
+#: templates/timeout.php:99
+msgid "Contains"
+msgstr "Містить"
+
+#: templates/preload.php:40
+msgid "Homepage"
+msgstr "Домашня сторінка"
+
+#: templates/update_success.php:9
+msgid "Success"
+msgstr "Успіх"
+
+#: inc/admin.php:1116 templates/preload.php:27
+msgid "Preload"
+msgstr "Попереднє завантаження"
+
+#: inc/admin.php:1077
+msgid "Cache System"
+msgstr "Система кешу"
+
+#: inc/admin.php:1078
+msgid "Enable"
+msgstr "Увімкнути"
+
+#: templates/nginx_gzip.php:9
+msgid "Enable Gzip"
+msgstr "Увімкніть Gzip"
+
+#: inc/admin.php:1596 inc/admin.php:1668 inc/admin.php:1908 inc/admin.php:1925
+#: inc/admin.php:1944 inc/admin.php:1962 inc/admin.php:1982
+msgid "Add New Rule"
+msgstr "Додати нове правило"
+
+#: inc/admin.php:1290
+msgid "Browser Caching"
+msgstr "Кеш браузера"
+
+#: inc/admin.php:1799
+msgid "Buy"
+msgstr "Придбати"
+
+#: inc/admin.php:1469
+msgid "Cache Statistics"
+msgstr "Статистика кешу"
+
+#: inc/admin.php:1873 templates/exclude.php:96 templates/preload.php:48
+msgid "Categories"
+msgstr "Категорії"
+
+#: inc/admin.php:2015
+msgid "CDN Settings"
+msgstr "Налаштування CDN"
+
+#: inc/admin.php:1768
+msgid "Checkout"
+msgstr "Оформлення"
+
+#: templates/timeout.php:141
+msgid "Choose One"
+msgstr "Виберіть один"
+
+#: inc/admin-toolbar.php:91 inc/admin.php:1517 templates/newpost.php:51
+#: templates/updatepost.php:49
+msgid "Clear All Cache"
+msgstr "Очистити весь кеш"
+
+#: inc/admin.php:1171
+msgid "Clear cache files when a post or page is published"
+msgstr "Очистити файли кешу під час публікації запису або сторінки"
+
+#: inc/admin.php:1178
+msgid "Clear cache files when a post or page is updated"
+msgstr "Очищайте файли кешу під час оновлення публікації або сторінки"
+
+#: templates/newpost.php:55 templates/updatepost.php:56
+msgid "Clear Cache of Homepage"
+msgstr "Очистити кеш головної сторінки"
+
+#: templates/newpost.php:58
+msgid "Clear Cache of Pagination"
+msgstr "Очистити кеш розбивки на сторінки"
+
+#: inc/admin.php:1832
+msgid "Download"
+msgstr "Завантажити"
+
+#: inc/admin-toolbar.php:115 inc/admin.php:1044
+msgid "Settings"
+msgstr "Налаштування"
+
+#: inc/admin.php:1177 templates/updatepost.php:18
+msgid "Update Post"
+msgstr "Оновити запис"
+
+#: inc/admin.php:1562 inc/admin.php:1881 templates/exclude.php:107
+#: templates/timeout.php:98
+msgid "Is Equal To"
+msgstr "Дорівнює"
+
+#: inc/admin.php:1885 templates/exclude.php:113
+msgid "has Google Analytics Parameters"
+msgstr "має параметри Google Analytics"
+
+#: inc/admin.php:1887 templates/exclude.php:115
+msgid "has Woocommerce Items in Cart"
+msgstr "має товари Woocommerce у кошику"
+
+#: templates/timeout.php:68
+msgid "Cache Timeout Wizard"
+msgstr "Майстер тайм-ауту (час очікування) кешу"
+
+#: templates/timeout.php:124
+msgid "Then"
+msgstr "Тоді"
+
+#: templates/timeout.php:169
+msgid "delete the files"
+msgstr "видалити файли"
+
+#: templates/timeout.php:189
+msgid "Server Time"
+msgstr "Час сервера"
+
+#: inc/admin.php:1131
+msgid "Mobile"
+msgstr "Мобільний"
+
+#: inc/admin.php:1278
+msgid "Gzip"
+msgstr "Gzip"
+
+#: inc/admin.php:1331 inc/admin.php:1337 inc/admin.php:1344
+msgid "Google Fonts"
+msgstr "Шрифти Google"
+
+#: inc/admin.php:1332 inc/admin.php:1338 inc/admin.php:1345
+msgid "Load Google Fonts asynchronously"
+msgstr "Асинхронне завантаження шрифтів Google"
+
+#: inc/admin.php:1754
+msgid "New Features"
+msgstr "Нові особливості"
+
+#: inc/admin.php:1559 inc/admin.php:1872 templates/exclude.php:95
+#: templates/timeout.php:96
+msgid "Home Page"
+msgstr "Головна сторінка"
+
+#: templates/preload.php:101
+msgid "Restart After Completed"
+msgstr "Перезапустити після завершення"
+
+#: inc/admin.php:453 inc/admin.php:456
+msgid "Options have been saved"
+msgstr "Параметри були збережені"
+
+#: inc/admin.php:1047
+msgid "Image Optimization"
+msgstr "Оптимізація зображень"
+
+#: inc/admin.php:1087 inc/admin.php:1093 inc/admin.php:1100 inc/admin.php:1107
+msgid "Widget Cache"
+msgstr "Кеш віджетів"
+
+#: inc/admin.php:1088 inc/admin.php:1094 inc/admin.php:1101 inc/admin.php:1108
+msgid "Reduce the number of SQL queries"
+msgstr "Зменшіть кількість SQL-запитів"
+
+#: inc/admin.php:1117
+msgid "Create the cache of all the site automatically"
+msgstr "Створити кеш всього сайту автоматично"
+
+#: inc/admin.php:1126
+msgid "Logged-in Users"
+msgstr "Зареєстровані користувачі"
+
+#: inc/admin.php:1127
+msgid "Don't show the cached version for logged-in users"
+msgstr "Не показувати кешовану версію для користувачів, які ввійшли в систему"
+
+#: inc/admin.php:1296
+msgid "Disable Emojis"
+msgstr "Вимкнути Emoji"
+
+#: inc/admin.php:1170 templates/newpost.php:18
+msgid "New Post"
+msgstr "Новий запис"
+
+#: inc/admin.php:1827
+msgid "Update"
+msgstr "Оновити"
+
+#: inc/admin.php:1874 templates/exclude.php:97 templates/preload.php:56
+msgid "Tags"
+msgstr "Позначки"
+
+#: inc/admin.php:1049
+msgid "Exclude"
+msgstr "Вилучити"
+
+#: inc/admin.php:1558 templates/timeout.php:95
+msgid "All"
+msgstr "Все"
+
+#: inc/admin-toolbar.php:86 inc/admin.php:1045 inc/admin.php:1509
+msgid "Delete Cache"
+msgstr "Очистити кеш"
+
+#: templates/newpost.php:68 templates/preload.php:115
+#: templates/updatepost.php:64
+msgid "OK"
+msgstr "OK"
+
+#: templates/disable_wp_cron.php:20
+msgid "Warning"
+msgstr "Внимание!"
+
+#: wpFastestCache.php:2186
+msgid "Once Every 7 Days"
+msgstr "Раз на 7 днів"
+
+#: wpFastestCache.php:2198
+msgid "Once Every 15 Days"
+msgstr "Раз на 15 днів"
+
+#: wpFastestCache.php:2180
+msgid "Once Every 3 Days"
+msgstr "Раз на 3 дні"
+
+#. Author of the plugin
+msgid "Emre Vona"
+msgstr "Emre Vona"
+
+#. Plugin URI of the plugin
+msgid "http://wordpress.org/plugins/wp-fastest-cache/"
+msgstr "http://wordpress.org/plugins/wp-fastest-cache/"
+
+#. Plugin Name of the plugin
+msgid "WP Fastest Cache"
+msgstr "WP Fastest Cache"
+
+#: wpFastestCache.php:2210
+msgid "Once a Year"
+msgstr "Раз в рік"
+
+#: wpFastestCache.php:2204
+msgid "Once a Month"
+msgstr "Раз в місяць"
+
+#: wpFastestCache.php:2192
+msgid "Once Every 10 Days"
+msgstr "Раз в кожні 10 днів"
+
+#: wpFastestCache.php:2174
+msgid "Once a Day"
+msgstr "Раз в день"
+
+#: wpFastestCache.php:2168
+msgid "Once Every 10 Hours"
+msgstr "Раз в кожні 10 годин"
+
+#: wpFastestCache.php:2162
+msgid "Once Every 9 Hours"
+msgstr "Раз в кожні 9 годин"
+
+#: wpFastestCache.php:2156
+msgid "Once Every 8 Hours"
+msgstr "Раз в кожні 8 годин"
+
+#: wpFastestCache.php:2150
+msgid "Once Every 7 Hours"
+msgstr "Раз в кожні 7 годин"
+
+#: wpFastestCache.php:2144
+msgid "Once Every 6 Hours"
+msgstr "Раз в кожні 6 годин"
+
+#: wpFastestCache.php:2138
+msgid "Once Every 5 Hours"
+msgstr "Раз в кожні 5 годин"
+
+#: wpFastestCache.php:2132
+msgid "Once Every 4 Hours"
+msgstr "Раз в кожні 4 години"
+
+#: wpFastestCache.php:2126
+msgid "Once Every 3 Hours"
+msgstr "Раз в кожні 3 години"
+
+#: wpFastestCache.php:2120
+msgid "Once Every 2 Hours"
+msgstr "Раз в кожні 2 години"
+
+#: wpFastestCache.php:2114
+msgid "Once an Hour"
+msgstr "Раз годину"
+
+#: wpFastestCache.php:2108
+msgid "Twice an Hour"
+msgstr "Двічі в годину"
+
+#: wpFastestCache.php:2102
+msgid "Once Every 15 Minutes"
+msgstr "Раз в кожні 15 хвилин"
+
+#: wpFastestCache.php:2096
+msgid "Once Every 5 Minutes"
+msgstr "Раз в кожні 5 хвилин"
+
+#: wpFastestCache.php:2090
+msgid "Once Every 1 Minute"
+msgstr "Раз в кожну хвилину"
+
+#. Description of the plugin
+msgid "The simplest and fastest WP Cache system"
+msgstr "Найпростіша і найшвидка система WP Cache"

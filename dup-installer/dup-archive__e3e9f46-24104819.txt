@@ -1,0 +1,1640 @@
+{
+    "dup_type": "lite",
+    "created": "2023-05-24 10:48:19",
+    "version_dup": "1.5.3.1",
+    "version_wp": "6.2.2",
+    "version_db": "10.6.12",
+    "version_php": "8.0.28",
+    "version_os": "Linux",
+    "blogname": "Talis Tales Atelier",
+    "exportOnlyDB": 0,
+    "secure_on": false,
+    "secure_pass": "$2a$08$PQloy.6oJNWcDi34Mo0vKuSaiE9tO9xAR3Nv6G0qWyu4UlIc4ToPG",
+    "dbhost": null,
+    "dbname": null,
+    "dbuser": null,
+    "cpnl_host": null,
+    "cpnl_user": null,
+    "cpnl_pass": null,
+    "cpnl_enable": null,
+    "wp_tableprefix": "wp_",
+    "mu_mode": 0,
+    "mu_generation": 0,
+    "mu_siteadmins": [
+        "admin"
+    ],
+    "subsites": [
+        {
+            "id": 1,
+            "domain": "testdomenweek.help",
+            "path": "\/",
+            "blogname": "Talis Tales Atelier",
+            "blog_prefix": "wp_",
+            "filteredTables": [],
+            "adminUsers": [
+                {
+                    "ID": "1",
+                    "user_login": "admin",
+                    "id": "1"
+                }
+            ],
+            "fullHomeUrl": "https:\/\/testdomenweek.help",
+            "fullSiteUrl": "https:\/\/testdomenweek.help",
+            "uploadPath": "wp-content\/uploads",
+            "fullUploadPath": "\/home\/u400347537\/domains\/testdomenweek.help\/public_html\/wp-content\/uploads",
+            "fullUploadSafePath": "\/home\/u400347537\/domains\/testdomenweek.help\/public_html\/wp-content\/uploads",
+            "fullUploadUrl": "https:\/\/testdomenweek.help\/wp-content\/uploads",
+            "filteredPaths": []
+        }
+    ],
+    "main_site_id": 1,
+    "mu_is_filtered": false,
+    "license_limit": 0,
+    "license_type": 0,
+    "dbInfo": {
+        "buildMode": "MYSQLDUMP",
+        "charSetList": [
+            "utf8mb4",
+            "utf8mb3"
+        ],
+        "collationList": [
+            "utf8mb3_general_ci",
+            "utf8mb4_general_ci",
+            "utf8mb4_unicode_520_ci",
+            "utf8mb4_unicode_ci"
+        ],
+        "engineList": [
+            "InnoDB"
+        ],
+        "isTablesUpperCase": 0,
+        "isNameUpperCase": 0,
+        "name": "u400347537_13",
+        "tablesBaseCount": 133,
+        "tablesFinalCount": 133,
+        "muFilteredTableCount": 0,
+        "tablesRowCount": 89794,
+        "tablesSizeOnDisk": 49643520,
+        "tablesList": {
+            "wp_actionscheduler_actions": {
+                "inaccurateRows": 5426,
+                "insertedRows": 5821,
+                "size": 4866048
+            },
+            "wp_actionscheduler_claims": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 32768
+            },
+            "wp_actionscheduler_groups": {
+                "inaccurateRows": 10,
+                "insertedRows": 10,
+                "size": 32768
+            },
+            "wp_actionscheduler_logs": {
+                "inaccurateRows": 16618,
+                "insertedRows": 17450,
+                "size": 2310144
+            },
+            "wp_aioseo_cache": {
+                "inaccurateRows": 150,
+                "insertedRows": 150,
+                "size": 196608
+            },
+            "wp_aioseo_notifications": {
+                "inaccurateRows": 3,
+                "insertedRows": 3,
+                "size": 98304
+            },
+            "wp_aioseo_posts": {
+                "inaccurateRows": 292,
+                "insertedRows": 303,
+                "size": 393216
+            },
+            "wp_commentmeta": {
+                "inaccurateRows": 2,
+                "insertedRows": 2,
+                "size": 49152
+            },
+            "wp_comments": {
+                "inaccurateRows": 244,
+                "insertedRows": 257,
+                "size": 212992
+            },
+            "wp_duplicator_packages": {
+                "inaccurateRows": 11,
+                "insertedRows": 13,
+                "size": 327680
+            },
+            "wp_ewwwio_images": {
+                "inaccurateRows": 6201,
+                "insertedRows": 6148,
+                "size": 3342336
+            },
+            "wp_ewwwio_queue": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 32768
+            },
+            "wp_gla_attribute_mapping_rules": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 16384
+            },
+            "wp_gla_budget_recommendations": {
+                "inaccurateRows": 4230,
+                "insertedRows": 4230,
+                "size": 376832
+            },
+            "wp_gla_merchant_issues": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 16384
+            },
+            "wp_gla_shipping_rates": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 49152
+            },
+            "wp_gla_shipping_times": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 32768
+            },
+            "wp_links": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 32768
+            },
+            "wp_mailpoet_automations": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 16384
+            },
+            "wp_mailpoet_automation_runs": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 32768
+            },
+            "wp_mailpoet_automation_run_logs": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 32768
+            },
+            "wp_mailpoet_automation_run_subjects": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 49152
+            },
+            "wp_mailpoet_automation_triggers": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 16384
+            },
+            "wp_mailpoet_automation_versions": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 32768
+            },
+            "wp_mailpoet_custom_fields": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 32768
+            },
+            "wp_mailpoet_dynamic_segment_filters": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 32768
+            },
+            "wp_mailpoet_feature_flags": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 32768
+            },
+            "wp_mailpoet_forms": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 16384
+            },
+            "wp_mailpoet_log": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 16384
+            },
+            "wp_mailpoet_migrations": {
+                "inaccurateRows": 8,
+                "insertedRows": 8,
+                "size": 32768
+            },
+            "wp_mailpoet_newsletters": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 49152
+            },
+            "wp_mailpoet_newsletter_links": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 65536
+            },
+            "wp_mailpoet_newsletter_option": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 32768
+            },
+            "wp_mailpoet_newsletter_option_fields": {
+                "inaccurateRows": 24,
+                "insertedRows": 24,
+                "size": 32768
+            },
+            "wp_mailpoet_newsletter_posts": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 32768
+            },
+            "wp_mailpoet_newsletter_segment": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 32768
+            },
+            "wp_mailpoet_newsletter_templates": {
+                "inaccurateRows": 67,
+                "insertedRows": 76,
+                "size": 2637824
+            },
+            "wp_mailpoet_scheduled_tasks": {
+                "inaccurateRows": 133,
+                "insertedRows": 133,
+                "size": 49152
+            },
+            "wp_mailpoet_scheduled_task_subscribers": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 32768
+            },
+            "wp_mailpoet_segments": {
+                "inaccurateRows": 3,
+                "insertedRows": 3,
+                "size": 49152
+            },
+            "wp_mailpoet_sending_queues": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 49152
+            },
+            "wp_mailpoet_settings": {
+                "inaccurateRows": 17,
+                "insertedRows": 17,
+                "size": 32768
+            },
+            "wp_mailpoet_statistics_bounces": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 16384
+            },
+            "wp_mailpoet_statistics_clicks": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 65536
+            },
+            "wp_mailpoet_statistics_forms": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 32768
+            },
+            "wp_mailpoet_statistics_newsletters": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 49152
+            },
+            "wp_mailpoet_statistics_opens": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 98304
+            },
+            "wp_mailpoet_statistics_unsubscribes": {
+                "inaccurateRows": 2,
+                "insertedRows": 4,
+                "size": 65536
+            },
+            "wp_mailpoet_statistics_woocommerce_purchases": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 81920
+            },
+            "wp_mailpoet_stats_notifications": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 49152
+            },
+            "wp_mailpoet_subscribers": {
+                "inaccurateRows": 2,
+                "insertedRows": 2,
+                "size": 147456
+            },
+            "wp_mailpoet_subscriber_custom_field": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 32768
+            },
+            "wp_mailpoet_subscriber_ips": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 32768
+            },
+            "wp_mailpoet_subscriber_segment": {
+                "inaccurateRows": 2,
+                "insertedRows": 3,
+                "size": 49152
+            },
+            "wp_mailpoet_subscriber_tag": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 49152
+            },
+            "wp_mailpoet_tags": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 32768
+            },
+            "wp_mailpoet_user_agents": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 32768
+            },
+            "wp_mailpoet_user_flags": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 32768
+            },
+            "wp_maxbuttonsv3": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 16384
+            },
+            "wp_maxbuttons_collections": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 16384
+            },
+            "wp_maxbuttons_collections_trans": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 16384
+            },
+            "wp_mc_banklinks": {
+                "inaccurateRows": 32,
+                "insertedRows": 32,
+                "size": 16384
+            },
+            "wp_options": {
+                "inaccurateRows": 1879,
+                "insertedRows": 1839,
+                "size": 10223616
+            },
+            "wp_postmeta": {
+                "inaccurateRows": 44593,
+                "insertedRows": 43034,
+                "size": 12107776
+            },
+            "wp_posts": {
+                "inaccurateRows": 1976,
+                "insertedRows": 2399,
+                "size": 6176768
+            },
+            "wp_ppress_coupons": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 65536
+            },
+            "wp_ppress_customers": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 49152
+            },
+            "wp_ppress_forms": {
+                "inaccurateRows": 7,
+                "insertedRows": 7,
+                "size": 49152
+            },
+            "wp_ppress_formsmeta": {
+                "inaccurateRows": 219,
+                "insertedRows": 219,
+                "size": 114688
+            },
+            "wp_ppress_meta_data": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 49152
+            },
+            "wp_ppress_ordermeta": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 16384
+            },
+            "wp_ppress_orders": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 147456
+            },
+            "wp_ppress_plans": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 16384
+            },
+            "wp_ppress_sessions": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 32768
+            },
+            "wp_ppress_subscriptions": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 114688
+            },
+            "wp_revslider_css": {
+                "inaccurateRows": 117,
+                "insertedRows": 117,
+                "size": 163840
+            },
+            "wp_revslider_css_bkp": {
+                "inaccurateRows": 47,
+                "insertedRows": 47,
+                "size": 32768
+            },
+            "wp_revslider_layer_animations": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 16384
+            },
+            "wp_revslider_layer_animations_bkp": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 16384
+            },
+            "wp_revslider_navigations": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 16384
+            },
+            "wp_revslider_navigations_bkp": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 16384
+            },
+            "wp_revslider_sliders": {
+                "inaccurateRows": 6,
+                "insertedRows": 6,
+                "size": 98304
+            },
+            "wp_revslider_sliders_bkp": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 32768
+            },
+            "wp_revslider_slides": {
+                "inaccurateRows": 10,
+                "insertedRows": 10,
+                "size": 278528
+            },
+            "wp_revslider_slides_bkp": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 32768
+            },
+            "wp_revslider_static_slides": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 32768
+            },
+            "wp_revslider_static_slides_bkp": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 32768
+            },
+            "wp_subscribers": {
+                "inaccurateRows": 0,
+                "insertedRows": 1,
+                "size": 16384
+            },
+            "wp_termmeta": {
+                "inaccurateRows": 256,
+                "insertedRows": 254,
+                "size": 49152
+            },
+            "wp_terms": {
+                "inaccurateRows": 754,
+                "insertedRows": 746,
+                "size": 180224
+            },
+            "wp_term_relationships": {
+                "inaccurateRows": 4160,
+                "insertedRows": 4101,
+                "size": 393216
+            },
+            "wp_term_taxonomy": {
+                "inaccurateRows": 754,
+                "insertedRows": 746,
+                "size": 229376
+            },
+            "wp_usermeta": {
+                "inaccurateRows": 70,
+                "insertedRows": 70,
+                "size": 81920
+            },
+            "wp_users": {
+                "inaccurateRows": 0,
+                "insertedRows": 1,
+                "size": 65536
+            },
+            "wp_users_subscribers": {
+                "inaccurateRows": 4,
+                "insertedRows": 4,
+                "size": 16384
+            },
+            "wp_wc_admin_notes": {
+                "inaccurateRows": 77,
+                "insertedRows": 84,
+                "size": 65536
+            },
+            "wp_wc_admin_note_actions": {
+                "inaccurateRows": 109,
+                "insertedRows": 109,
+                "size": 81920
+            },
+            "wp_wc_category_lookup": {
+                "inaccurateRows": 48,
+                "insertedRows": 48,
+                "size": 16384
+            },
+            "wp_wc_customer_lookup": {
+                "inaccurateRows": 0,
+                "insertedRows": 2,
+                "size": 49152
+            },
+            "wp_wc_download_log": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 49152
+            },
+            "wp_wc_order_coupon_lookup": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 49152
+            },
+            "wp_wc_order_product_lookup": {
+                "inaccurateRows": 12,
+                "insertedRows": 14,
+                "size": 81920
+            },
+            "wp_wc_order_stats": {
+                "inaccurateRows": 0,
+                "insertedRows": 5,
+                "size": 65536
+            },
+            "wp_wc_order_tax_lookup": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 49152
+            },
+            "wp_wc_product_attributes_lookup": {
+                "inaccurateRows": 679,
+                "insertedRows": 678,
+                "size": 147456
+            },
+            "wp_wc_product_download_directories": {
+                "inaccurateRows": 2,
+                "insertedRows": 2,
+                "size": 32768
+            },
+            "wp_wc_product_meta_lookup": {
+                "inaccurateRows": 230,
+                "insertedRows": 230,
+                "size": 147456
+            },
+            "wp_wc_rate_limits": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 32768
+            },
+            "wp_wc_reserved_stock": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 16384
+            },
+            "wp_wc_tax_rate_classes": {
+                "inaccurateRows": 2,
+                "insertedRows": 2,
+                "size": 32768
+            },
+            "wp_wc_webhooks": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 32768
+            },
+            "wp_wdp_orders": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 65536
+            },
+            "wp_wdp_order_items": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 81920
+            },
+            "wp_wdp_persistent_rules_cache": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 16384
+            },
+            "wp_wdp_rules": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 49152
+            },
+            "wp_woocommerce_api_keys": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 49152
+            },
+            "wp_woocommerce_attribute_taxonomies": {
+                "inaccurateRows": 9,
+                "insertedRows": 9,
+                "size": 32768
+            },
+            "wp_woocommerce_downloadable_product_permissions": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 81920
+            },
+            "wp_woocommerce_log": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 32768
+            },
+            "wp_woocommerce_order_itemmeta": {
+                "inaccurateRows": 151,
+                "insertedRows": 157,
+                "size": 49152
+            },
+            "wp_woocommerce_order_items": {
+                "inaccurateRows": 19,
+                "insertedRows": 19,
+                "size": 32768
+            },
+            "wp_woocommerce_payment_tokenmeta": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 49152
+            },
+            "wp_woocommerce_payment_tokens": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 32768
+            },
+            "wp_woocommerce_sessions": {
+                "inaccurateRows": 4,
+                "insertedRows": 4,
+                "size": 32768
+            },
+            "wp_woocommerce_shipping_zones": {
+                "inaccurateRows": 0,
+                "insertedRows": 1,
+                "size": 16384
+            },
+            "wp_woocommerce_shipping_zone_locations": {
+                "inaccurateRows": 1,
+                "insertedRows": 1,
+                "size": 49152
+            },
+            "wp_woocommerce_shipping_zone_methods": {
+                "inaccurateRows": 7,
+                "insertedRows": 7,
+                "size": 16384
+            },
+            "wp_woocommerce_tax_rates": {
+                "inaccurateRows": 52,
+                "insertedRows": 52,
+                "size": 81920
+            },
+            "wp_woocommerce_tax_rate_locations": {
+                "inaccurateRows": 44,
+                "insertedRows": 46,
+                "size": 49152
+            },
+            "wp_wpmailsmtp_debug_events": {
+                "inaccurateRows": 8,
+                "insertedRows": 10,
+                "size": 16384
+            },
+            "wp_wpmailsmtp_tasks_meta": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 16384
+            },
+            "wp_yith_wcwl": {
+                "inaccurateRows": 7,
+                "insertedRows": 7,
+                "size": 32768
+            },
+            "wp_yith_wcwl_lists": {
+                "inaccurateRows": 4,
+                "insertedRows": 4,
+                "size": 49152
+            }
+        },
+        "varLowerCaseTables": "0",
+        "dbEngine": "MariaDB",
+        "version": "10.6.12",
+        "versionComment": "MariaDB Server",
+        "viewCount": 0,
+        "procCount": 0,
+        "funcCount": 0,
+        "triggerList": []
+    },
+    "packInfo": {
+        "packageId": 15,
+        "packageName": "20230517_talistalesatelier",
+        "packageHash": "e3e9f46-24104819",
+        "secondaryHash": "3c0e95c-24104819"
+    },
+    "fileInfo": {
+        "dirCount": 5281,
+        "fileCount": 52549,
+        "size": 1226245607
+    },
+    "wpInfo": {
+        "version": "6.2.2",
+        "is_multisite": false,
+        "network_id": 1,
+        "targetRoot": "\/home\/u400347537\/domains\/testdomenweek.help\/public_html",
+        "targetPaths": [
+            "\/home\/u400347537\/domains\/testdomenweek.help\/public_html"
+        ],
+        "adminUsers": [
+            {
+                "ID": "1",
+                "user_login": "admin",
+                "id": "1"
+            }
+        ],
+        "configs": {
+            "defines": {
+                "ABSPATH": {
+                    "value": "\/home\/u400347537\/domains\/testdomenweek.help\/public_html\/",
+                    "inWpConfig": true
+                },
+                "DB_CHARSET": {
+                    "value": "utf8mb4",
+                    "inWpConfig": true
+                },
+                "DB_COLLATE": {
+                    "value": "",
+                    "inWpConfig": true
+                },
+                "AUTH_KEY": {
+                    "value": "[<$;5)JmrA;kTf0gCy~*] }YJ0.yoBP4(1x>%1kPCa<pE[6p=Pi>EV+*3fdQ%Ide",
+                    "inWpConfig": true
+                },
+                "SECURE_AUTH_KEY": {
+                    "value": "Rgu~_E-6L+2oGZ]^E2h<Np3LXWe6S*)UAE~{u!\/+4r-[IdP[%TQ!;?Jg|^0zFm:P",
+                    "inWpConfig": true
+                },
+                "LOGGED_IN_KEY": {
+                    "value": ">+;gBYeX+9DRoS503l}OyvyfqWZ5!+-U)_A@3qFMv)]N? d%BY29p7\/t,\/Xyu]5S",
+                    "inWpConfig": true
+                },
+                "NONCE_KEY": {
+                    "value": "\/_#pSlmqB.&NC7>Bw0&eUYJY R0U)qB(?f]];RQ,^xM0=J1dj-(goNd}!rzbgM[v",
+                    "inWpConfig": true
+                },
+                "AUTH_SALT": {
+                    "value": "K@t,KGUFu& +P+}_%8g=%MZ77cQ}B(z3#Px?5&MXBX_2l^%Ns}ptT%(92[;f<MI1",
+                    "inWpConfig": true
+                },
+                "SECURE_AUTH_SALT": {
+                    "value": "Ei^OBMciU])9u Gu\/6eg4gH4~O^sp15k-*sT`V=.gF|uC<R5VEfaIXJae xF9>Y4",
+                    "inWpConfig": true
+                },
+                "LOGGED_IN_SALT": {
+                    "value": "wESvy$J;-x:ypQkm<HZe?bP>~n#X,5<5N:9&-iWHf&8S,Tl\/Rfd@\/FP4CJ Qufg[",
+                    "inWpConfig": true
+                },
+                "NONCE_SALT": {
+                    "value": "VV+V3[[=c4@LNi[\/lxnYyknk@D\/5w^  zQxnqQX!Ji6wFa$W,A52xyhALL|\/TA8[",
+                    "inWpConfig": true
+                },
+                "WP_SITEURL": {
+                    "value": "https:\/\/testdomenweek.help\/",
+                    "inWpConfig": true
+                },
+                "WP_CONTENT_DIR": {
+                    "value": "\/home\/u400347537\/domains\/testdomenweek.help\/public_html\/wp-content",
+                    "inWpConfig": false
+                },
+                "WP_CONTENT_URL": {
+                    "value": "https:\/\/testdomenweek.help\/wp-content",
+                    "inWpConfig": false
+                },
+                "WP_PLUGIN_DIR": {
+                    "value": "\/home\/u400347537\/domains\/testdomenweek.help\/public_html\/wp-content\/plugins",
+                    "inWpConfig": false
+                },
+                "WP_PLUGIN_URL": {
+                    "value": "https:\/\/testdomenweek.help\/wp-content\/plugins",
+                    "inWpConfig": false
+                },
+                "PLUGINDIR": {
+                    "value": "wp-content\/plugins",
+                    "inWpConfig": false
+                },
+                "AUTOSAVE_INTERVAL": {
+                    "value": 60,
+                    "inWpConfig": false
+                },
+                "WP_POST_REVISIONS": {
+                    "value": true,
+                    "inWpConfig": false
+                },
+                "COOKIE_DOMAIN": {
+                    "value": false,
+                    "inWpConfig": false
+                },
+                "MULTISITE": {
+                    "value": false,
+                    "inWpConfig": false
+                },
+                "WP_DEBUG": {
+                    "value": false,
+                    "inWpConfig": true
+                },
+                "SCRIPT_DEBUG": {
+                    "value": false,
+                    "inWpConfig": false
+                },
+                "WP_DEBUG_LOG": {
+                    "value": false,
+                    "inWpConfig": false
+                },
+                "WP_DEBUG_DISPLAY": {
+                    "value": true,
+                    "inWpConfig": false
+                },
+                "WP_MEMORY_LIMIT": {
+                    "value": "40M",
+                    "inWpConfig": false
+                },
+                "WP_MAX_MEMORY_LIMIT": {
+                    "value": "1536M",
+                    "inWpConfig": false
+                },
+                "WP_CACHE": {
+                    "value": false,
+                    "inWpConfig": false
+                },
+                "WP_LANG_DIR": {
+                    "value": "\/home\/u400347537\/domains\/testdomenweek.help\/public_html\/wp-content\/languages",
+                    "inWpConfig": false
+                },
+                "WP_CRON_LOCK_TIMEOUT": {
+                    "value": 60,
+                    "inWpConfig": false
+                },
+                "COOKIEPATH": {
+                    "value": "\/",
+                    "inWpConfig": false
+                },
+                "SITECOOKIEPATH": {
+                    "value": "\/",
+                    "inWpConfig": false
+                },
+                "ADMIN_COOKIE_PATH": {
+                    "value": "\/wp-admin",
+                    "inWpConfig": false
+                },
+                "PLUGINS_COOKIE_PATH": {
+                    "value": "\/wp-content\/plugins",
+                    "inWpConfig": false
+                },
+                "TEMPLATEPATH": {
+                    "value": "\/home\/u400347537\/domains\/testdomenweek.help\/public_html\/wp-content\/themes\/handmade",
+                    "inWpConfig": false
+                },
+                "STYLESHEETPATH": {
+                    "value": "\/home\/u400347537\/domains\/testdomenweek.help\/public_html\/wp-content\/themes\/handmade",
+                    "inWpConfig": false
+                },
+                "EMPTY_TRASH_DAYS": {
+                    "value": 30,
+                    "inWpConfig": false
+                },
+                "FORCE_SSL_ADMIN": {
+                    "value": true,
+                    "inWpConfig": false
+                },
+                "WPMU_PLUGIN_DIR": {
+                    "value": "\/home\/u400347537\/domains\/testdomenweek.help\/public_html\/wp-content\/mu-plugins",
+                    "inWpConfig": false
+                },
+                "WPMU_PLUGIN_URL": {
+                    "value": "https:\/\/testdomenweek.help\/wp-content\/mu-plugins",
+                    "inWpConfig": false
+                },
+                "MUPLUGINDIR": {
+                    "value": "wp-content\/mu-plugins",
+                    "inWpConfig": false
+                }
+            },
+            "realValues": {
+                "siteUrl": "https:\/\/testdomenweek.help",
+                "homeUrl": "https:\/\/testdomenweek.help",
+                "loginUrl": "https:\/\/testdomenweek.help\/%d0%b2%d1%85%d0%be%d0%b4\/",
+                "contentUrl": "https:\/\/testdomenweek.help\/wp-content",
+                "uploadBaseUrl": "https:\/\/testdomenweek.help\/wp-content\/uploads",
+                "pluginsUrl": "https:\/\/testdomenweek.help\/wp-content\/plugins",
+                "mupluginsUrl": "https:\/\/testdomenweek.help\/wp-content\/mu-plugins",
+                "themesUrl": "https:\/\/testdomenweek.help\/wp-content\/themes",
+                "originalPaths": {
+                    "home": "\/home\/u400347537\/domains\/testdomenweek.help\/public_html",
+                    "abs": "\/home\/u400347537\/domains\/testdomenweek.help\/public_html",
+                    "wpconfig": "\/home\/u400347537\/domains\/testdomenweek.help\/public_html",
+                    "wpcontent": "\/home\/u400347537\/domains\/testdomenweek.help\/public_html\/wp-content",
+                    "uploads": "\/home\/u400347537\/domains\/testdomenweek.help\/public_html\/wp-content\/uploads",
+                    "plugins": "\/home\/u400347537\/domains\/testdomenweek.help\/public_html\/wp-content\/plugins",
+                    "muplugins": "\/home\/u400347537\/domains\/testdomenweek.help\/public_html\/wp-content\/mu-plugins",
+                    "themes": "\/home\/u400347537\/domains\/testdomenweek.help\/public_html\/wp-content\/themes"
+                },
+                "archivePaths": {
+                    "home": "\/home\/u400347537\/domains\/testdomenweek.help\/public_html",
+                    "abs": "\/home\/u400347537\/domains\/testdomenweek.help\/public_html",
+                    "wpconfig": "\/home\/u400347537\/domains\/testdomenweek.help\/public_html",
+                    "wpcontent": "\/home\/u400347537\/domains\/testdomenweek.help\/public_html\/wp-content",
+                    "uploads": "\/home\/u400347537\/domains\/testdomenweek.help\/public_html\/wp-content\/uploads",
+                    "plugins": "\/home\/u400347537\/domains\/testdomenweek.help\/public_html\/wp-content\/plugins",
+                    "muplugins": "\/home\/u400347537\/domains\/testdomenweek.help\/public_html\/wp-content\/mu-plugins",
+                    "themes": "\/home\/u400347537\/domains\/testdomenweek.help\/public_html\/wp-content\/themes"
+                }
+            }
+        },
+        "plugins": {
+            "akismet\/akismet.php": {
+                "slug": "akismet\/akismet.php",
+                "name": "Akismet Anti-Spam",
+                "version": "5.1",
+                "pluginURI": "https:\/\/akismet.com\/",
+                "author": "Automattic",
+                "authorURI": "https:\/\/automattic.com\/wordpress-plugins\/",
+                "description": "Used by millions, Akismet is quite possibly the best way in the world to <strong>protect your blog from spam<\/strong>. It keeps your site protected even while you sleep. To get started: activate the Akismet plugin and then go to your Akismet Settings page to set up your API key.",
+                "title": "Akismet Anti-Spam",
+                "networkActive": false,
+                "active": false,
+                "mustUse": false,
+                "dropIns": false
+            },
+            "classic-editor\/classic-editor.php": {
+                "slug": "classic-editor\/classic-editor.php",
+                "name": "Classic Editor",
+                "version": "1.6.3",
+                "pluginURI": "https:\/\/wordpress.org\/plugins\/classic-editor\/",
+                "author": "WordPress Contributors",
+                "authorURI": "https:\/\/github.com\/WordPress\/classic-editor\/",
+                "description": "Enables the WordPress classic editor and the old-style Edit Post screen with TinyMCE, Meta Boxes, etc. Supports the older plugins that extend this screen.",
+                "title": "Classic Editor",
+                "networkActive": false,
+                "active": true,
+                "mustUse": false,
+                "dropIns": false
+            },
+            "contact-form-7\/wp-contact-form-7.php": {
+                "slug": "contact-form-7\/wp-contact-form-7.php",
+                "name": "Contact Form 7",
+                "version": "5.7.6",
+                "pluginURI": "https:\/\/contactform7.com\/",
+                "author": "Takayuki Miyoshi",
+                "authorURI": "https:\/\/ideasilo.wordpress.com\/",
+                "description": "Just another contact form plugin. Simple but flexible.",
+                "title": "Contact Form 7",
+                "networkActive": false,
+                "active": true,
+                "mustUse": false,
+                "dropIns": false
+            },
+            "duplicator\/duplicator.php": {
+                "slug": "duplicator\/duplicator.php",
+                "name": "Duplicator",
+                "version": "1.5.3.1",
+                "pluginURI": "https:\/\/snapcreek.com\/duplicator\/duplicator-free\/",
+                "author": "Snap Creek",
+                "authorURI": "http:\/\/www.snapcreek.com\/duplicator\/",
+                "description": "Migrate and backup a copy of your WordPress files and database. Duplicate and move a site from one location to another quickly.",
+                "title": "Duplicator",
+                "networkActive": false,
+                "active": true,
+                "mustUse": false,
+                "dropIns": false
+            },
+            "easy-table-of-contents\/easy-table-of-contents.php": {
+                "slug": "easy-table-of-contents\/easy-table-of-contents.php",
+                "name": "Easy Table of Contents",
+                "version": "2.0.47.1",
+                "pluginURI": "https:\/\/tocwp.com\/",
+                "author": "Magazine3",
+                "authorURI": "https:\/\/tocwp.com\/",
+                "description": "Adds a user friendly and fully automatic way to create and display a table of contents generated from the page content.",
+                "title": "Easy Table of Contents",
+                "networkActive": false,
+                "active": true,
+                "mustUse": false,
+                "dropIns": false
+            },
+            "envato-market\/envato-market.php": {
+                "slug": "envato-market\/envato-market.php",
+                "name": "Envato Market",
+                "version": "2.0.7",
+                "pluginURI": "https:\/\/envato.com\/market-plugin\/",
+                "author": "Envato",
+                "authorURI": "https:\/\/envato.com",
+                "description": "WordPress Theme & Plugin management for the Envato Market.",
+                "title": "Envato Market",
+                "networkActive": false,
+                "active": true,
+                "mustUse": false,
+                "dropIns": false
+            },
+            "estonian-shipping-methods-for-woocommerce\/estonian-shipping-methods-for-woocommerce.php": {
+                "slug": "estonian-shipping-methods-for-woocommerce\/estonian-shipping-methods-for-woocommerce.php",
+                "name": "Estonian Shipping Methods for WooCommerce",
+                "version": "1.7.2",
+                "pluginURI": "https:\/\/github.com\/KonektOU\/estonian-shipping-methods-for-woocommerce",
+                "author": "Konekt O\u00dc",
+                "authorURI": "https:\/\/www.konekt.ee",
+                "description": "Extends WooCommerce with most commonly used Estonian shipping methods.",
+                "title": "Estonian Shipping Methods for WooCommerce",
+                "networkActive": false,
+                "active": true,
+                "mustUse": false,
+                "dropIns": false
+            },
+            "woocommerce-eu-vat-compliance\/eu-vat-compliance.php": {
+                "slug": "woocommerce-eu-vat-compliance\/eu-vat-compliance.php",
+                "name": "EU\/UK VAT Compliance for WooCommerce (Free)",
+                "version": "1.27.23",
+                "pluginURI": "https:\/\/www.simbahosting.co.uk\/s3\/product\/woocommerce-eu-vat-compliance\/",
+                "author": "David Anderson",
+                "authorURI": "https:\/\/www.simbahosting.co.uk\/s3\/shop\/",
+                "description": "Provides features to assist WooCommerce with European VAT compliance",
+                "title": "EU\/UK VAT Compliance for WooCommerce (Free)",
+                "networkActive": false,
+                "active": true,
+                "mustUse": false,
+                "dropIns": false
+            },
+            "ewww-image-optimizer\/ewww-image-optimizer.php": {
+                "slug": "ewww-image-optimizer\/ewww-image-optimizer.php",
+                "name": "EWWW Image Optimizer",
+                "version": "6.9.3",
+                "pluginURI": "https:\/\/wordpress.org\/plugins\/ewww-image-optimizer\/",
+                "author": "Exactly WWW",
+                "authorURI": "https:\/\/ewww.io\/",
+                "description": "Smaller Images, Faster Sites, Happier Visitors. Comprehensive image optimization that doesn't require a degree in rocket science.",
+                "title": "EWWW Image Optimizer",
+                "networkActive": false,
+                "active": true,
+                "mustUse": false,
+                "dropIns": false
+            },
+            "google-analytics-for-wordpress\/googleanalytics.php": {
+                "slug": "google-analytics-for-wordpress\/googleanalytics.php",
+                "name": "Google Analytics for WordPress by MonsterInsights",
+                "version": "8.14.1",
+                "pluginURI": "https:\/\/www.monsterinsights.com\/?utm_source=liteplugin&utm_medium=pluginheader&utm_campaign=pluginurl&utm_content=7%2E0%2E0",
+                "author": "MonsterInsights",
+                "authorURI": "https:\/\/www.monsterinsights.com\/lite\/?utm_source=liteplugin&utm_medium=pluginheader&utm_campaign=authoruri&utm_content=7%2E0%2E0",
+                "description": "The best Google Analytics plugin for WordPress. See how visitors find and use your website, so you can keep them coming back.",
+                "title": "Google Analytics for WordPress by MonsterInsights",
+                "networkActive": false,
+                "active": true,
+                "mustUse": false,
+                "dropIns": false
+            },
+            "google-listings-and-ads\/google-listings-and-ads.php": {
+                "slug": "google-listings-and-ads\/google-listings-and-ads.php",
+                "name": "Google Listings and Ads",
+                "version": "2.4.2",
+                "pluginURI": "",
+                "author": "WooCommerce",
+                "authorURI": "https:\/\/woocommerce.com\/",
+                "description": "Native integration with Google that allows merchants to easily display their products across Google\u2019s network.",
+                "title": "Google Listings and Ads",
+                "networkActive": false,
+                "active": true,
+                "mustUse": false,
+                "dropIns": false
+            },
+            "handmade-framework\/g5plus-framework.php": {
+                "slug": "handmade-framework\/g5plus-framework.php",
+                "name": "Handmade Framework",
+                "version": "3.8",
+                "pluginURI": "http:\/\/g5plus.net",
+                "author": "g5plus",
+                "authorURI": "http:\/\/g5plus.net",
+                "description": "The Handmade Framework plugin.",
+                "title": "Handmade Framework",
+                "networkActive": false,
+                "active": true,
+                "mustUse": false,
+                "dropIns": false
+            },
+            "hello.php": {
+                "slug": "hello.php",
+                "name": "Hello Dolly",
+                "version": "1.7.2",
+                "pluginURI": "http:\/\/wordpress.org\/plugins\/hello-dolly\/",
+                "author": "Matt Mullenweg",
+                "authorURI": "http:\/\/ma.tt\/",
+                "description": "This is not just a plugin, it symbolizes the hope and enthusiasm of an entire generation summed up in two words sung most famously by Louis Armstrong: Hello, Dolly. When activated you will randomly see a lyric from <cite>Hello, Dolly<\/cite> in the upper right of your admin screen on every page.",
+                "title": "Hello Dolly",
+                "networkActive": false,
+                "active": false,
+                "mustUse": false,
+                "dropIns": false
+            },
+            "jetpack\/jetpack.php": {
+                "slug": "jetpack\/jetpack.php",
+                "name": "Jetpack",
+                "version": "12.0",
+                "pluginURI": "https:\/\/jetpack.com",
+                "author": "Automattic",
+                "authorURI": "https:\/\/jetpack.com",
+                "description": "Security, performance, and marketing tools made by WordPress experts. Jetpack keeps your site protected so you can focus on more important things.",
+                "title": "Jetpack",
+                "networkActive": false,
+                "active": true,
+                "mustUse": false,
+                "dropIns": false
+            },
+            "loco-translate\/loco.php": {
+                "slug": "loco-translate\/loco.php",
+                "name": "Loco Translate",
+                "version": "2.6.4",
+                "pluginURI": "https:\/\/wordpress.org\/plugins\/loco-translate\/",
+                "author": "Tim Whitlock",
+                "authorURI": "https:\/\/localise.biz\/wordpress\/plugin",
+                "description": "Translate themes and plugins directly in WordPress",
+                "title": "Loco Translate",
+                "networkActive": false,
+                "active": true,
+                "mustUse": false,
+                "dropIns": false
+            },
+            "mailpoet\/mailpoet.php": {
+                "slug": "mailpoet\/mailpoet.php",
+                "name": "MailPoet",
+                "version": "4.11.0",
+                "pluginURI": "https:\/\/www.mailpoet.com",
+                "author": "MailPoet",
+                "authorURI": "https:\/\/www.mailpoet.com",
+                "description": "Create and send newsletters, post notifications and welcome emails from your WordPress.",
+                "title": "MailPoet",
+                "networkActive": false,
+                "active": true,
+                "mustUse": false,
+                "dropIns": false
+            },
+            "maxbuttons\/maxbuttons.php": {
+                "slug": "maxbuttons\/maxbuttons.php",
+                "name": "MaxButtons",
+                "version": "9.5.3",
+                "pluginURI": "http:\/\/maxbuttons.com",
+                "author": "Max Foundry",
+                "authorURI": "http:\/\/maxfoundry.com",
+                "description": "The best WordPress button generator. This is the free version; the Pro version <a href=\"http:\/\/maxbuttons.com\/?ref=mbfree\">can be found here<\/a>.",
+                "title": "MaxButtons",
+                "networkActive": false,
+                "active": true,
+                "mustUse": false,
+                "dropIns": false
+            },
+            "mailchimp-for-wp\/mailchimp-for-wp.php": {
+                "slug": "mailchimp-for-wp\/mailchimp-for-wp.php",
+                "name": "MC4WP: Mailchimp for WordPress",
+                "version": "4.9.3",
+                "pluginURI": "https:\/\/www.mc4wp.com\/#utm_source=wp-plugin&utm_medium=mailchimp-for-wp&utm_campaign=plugins-page",
+                "author": "ibericode",
+                "authorURI": "https:\/\/ibericode.com\/",
+                "description": "Mailchimp for WordPress by ibericode. Adds various highly effective sign-up methods to your site.",
+                "title": "MC4WP: Mailchimp for WordPress",
+                "networkActive": false,
+                "active": true,
+                "mustUse": false,
+                "dropIns": false
+            },
+            "multilingual-contact-form-7-with-polylang\/plugin.php": {
+                "slug": "multilingual-contact-form-7-with-polylang\/plugin.php",
+                "name": "Multilingual Contact Form 7 with Polylang",
+                "version": "1.0.6",
+                "pluginURI": "",
+                "author": "Andreas M\u00fcnch",
+                "authorURI": "https:\/\/andreasmuench.de",
+                "description": "Enables translation and use of the same forms in different languages of Contact Form 7 forms with Polylang",
+                "title": "Multilingual Contact Form 7 with Polylang",
+                "networkActive": false,
+                "active": true,
+                "mustUse": false,
+                "dropIns": false
+            },
+            "optinmonster\/optin-monster-wp-api.php": {
+                "slug": "optinmonster\/optin-monster-wp-api.php",
+                "name": "OptinMonster",
+                "version": "2.13.2",
+                "pluginURI": "https:\/\/optinmonster.com",
+                "author": "OptinMonster Popup Builder Team",
+                "authorURI": "https:\/\/optinmonster.com",
+                "description": "OptinMonster is the best WordPress popup builder plugin that helps you grow your email newsletter list and sales with email popups, exit intent popups, floating bars and more!",
+                "title": "OptinMonster",
+                "networkActive": false,
+                "active": true,
+                "mustUse": false,
+                "dropIns": false
+            },
+            "pinterest-for-woocommerce\/pinterest-for-woocommerce.php": {
+                "slug": "pinterest-for-woocommerce\/pinterest-for-woocommerce.php",
+                "name": "Pinterest for WooCommerce",
+                "version": "1.2.17",
+                "pluginURI": "https:\/\/woocommerce.com\/products\/pinterest-for-woocommerce\/",
+                "author": "WooCommerce",
+                "authorURI": "https:\/\/woocommerce.com",
+                "description": "Grow your business on Pinterest! Use this official plugin to allow shoppers to Pin products while browsing your store, track conversions, and advertise on Pinterest.",
+                "title": "Pinterest for WooCommerce",
+                "networkActive": false,
+                "active": true,
+                "mustUse": false,
+                "dropIns": false
+            },
+            "polylang\/polylang.php": {
+                "slug": "polylang\/polylang.php",
+                "name": "Polylang",
+                "version": "3.3.3",
+                "pluginURI": "https:\/\/polylang.pro",
+                "author": "WP SYNTEX",
+                "authorURI": "https:\/\/polylang.pro",
+                "description": "Adds multilingual capability to WordPress",
+                "title": "Polylang",
+                "networkActive": false,
+                "active": true,
+                "mustUse": false,
+                "dropIns": false
+            },
+            "polylang-wc\/polylang-wc.php": {
+                "slug": "polylang-wc\/polylang-wc.php",
+                "name": "Polylang for WooCommerce",
+                "version": "1.6.3",
+                "pluginURI": "https:\/\/polylang.pro",
+                "author": "WP SYNTEX",
+                "authorURI": "https:\/\/polylang.pro",
+                "description": "Adds multilingual capability to WooCommerce",
+                "title": "Polylang for WooCommerce",
+                "networkActive": false,
+                "active": true,
+                "mustUse": false,
+                "dropIns": false
+            },
+            "polylang-pro\/polylang.php": {
+                "slug": "polylang-pro\/polylang.php",
+                "name": "Polylang Pro",
+                "version": "3.2.4",
+                "pluginURI": "https:\/\/polylang.pro",
+                "author": "WP SYNTEX",
+                "authorURI": "https:\/\/polylang.pro",
+                "description": "Adds multilingual capability to WordPress",
+                "title": "Polylang Pro",
+                "networkActive": false,
+                "active": false,
+                "mustUse": false,
+                "dropIns": false
+            },
+            "wp-user-avatar\/wp-user-avatar.php": {
+                "slug": "wp-user-avatar\/wp-user-avatar.php",
+                "name": "ProfilePress",
+                "version": "4.10.1",
+                "pluginURI": "https:\/\/profilepress.com",
+                "author": "ProfilePress Membership Team",
+                "authorURI": "https:\/\/profilepress.com",
+                "description": "The modern WordPress membership and user profile plugin.",
+                "title": "ProfilePress",
+                "networkActive": false,
+                "active": true,
+                "mustUse": false,
+                "dropIns": false
+            },
+            "schema\/schema.php": {
+                "slug": "schema\/schema.php",
+                "name": "Schema",
+                "version": "1.7.9.5",
+                "pluginURI": "https:\/\/schema.press",
+                "author": "Hesham",
+                "authorURI": "http:\/\/zebida.com",
+                "description": "The next generation of Structured Data.",
+                "title": "Schema",
+                "networkActive": false,
+                "active": true,
+                "mustUse": false,
+                "dropIns": false
+            },
+            "revslider\/revslider.php": {
+                "slug": "revslider\/revslider.php",
+                "name": "Slider Revolution",
+                "version": "6.6.8",
+                "pluginURI": "https:\/\/www.sliderrevolution.com\/",
+                "author": "ThemePunch",
+                "authorURI": "https:\/\/themepunch.com\/",
+                "description": "Slider Revolution - More than just a WordPress Slider",
+                "title": "Slider Revolution",
+                "networkActive": false,
+                "active": true,
+                "mustUse": false,
+                "dropIns": false
+            },
+            "tiktok-for-business\/tiktok-for-woocommerce.php": {
+                "slug": "tiktok-for-business\/tiktok-for-woocommerce.php",
+                "name": "TikTok",
+                "version": "1.0.16",
+                "pluginURI": "https:\/\/wordpress.org\/plugins\/tiktok-for-business",
+                "author": "TikTok",
+                "authorURI": "",
+                "description": "With the TikTok x WooCommerce integration, it's easier than ever to unlock innovative social commerce features for your business to drive traffic and sales to a highly engaged community. With guided & simple setup prompts, you can sync your WooCommerce product catalog and promote it with custom ads without leaving your dashboard. Also, in just 1 click you can install the most-advanced TikTok pixel to unlock advanced visibility into detailed campaign performance tracking. Reach over 1 billion users, globally, and drive more e-commerce sales when you sell via one of the world\u2019s most downloaded applications!",
+                "title": "TikTok",
+                "networkActive": false,
+                "active": true,
+                "mustUse": false,
+                "dropIns": false
+            },
+            "woocommerce\/woocommerce.php": {
+                "slug": "woocommerce\/woocommerce.php",
+                "name": "WooCommerce",
+                "version": "7.6.1",
+                "pluginURI": "https:\/\/woocommerce.com\/",
+                "author": "Automattic",
+                "authorURI": "https:\/\/woocommerce.com",
+                "description": "An eCommerce toolkit that helps you sell anything. Beautifully.",
+                "title": "WooCommerce",
+                "networkActive": false,
+                "active": true,
+                "mustUse": false,
+                "dropIns": false
+            },
+            "woocommerce-advanced-free-shipping\/woocommerce-advanced-free-shipping.php": {
+                "slug": "woocommerce-advanced-free-shipping\/woocommerce-advanced-free-shipping.php",
+                "name": "WooCommerce Advanced Free Shipping",
+                "version": "1.1.5",
+                "pluginURI": "https:\/\/wordpress.org\/plugins\/woocommerce-advanced-free-shipping\/",
+                "author": "Jeroen Sormani",
+                "authorURI": "https:\/\/jeroensormani.com\/",
+                "description": "WooCommerce Advanced Free Shipping is an plugin which allows you to set up advanced free shipping conditions.",
+                "title": "WooCommerce Advanced Free Shipping",
+                "networkActive": false,
+                "active": true,
+                "mustUse": false,
+                "dropIns": false
+            },
+            "woo-free-shipping-per-product\/free-shippging-pre-product.php": {
+                "slug": "woo-free-shipping-per-product\/free-shippging-pre-product.php",
+                "name": "WooCommerce Free Shipping Per Product",
+                "version": "1.2.3",
+                "pluginURI": "https:\/\/wpruby.com\/",
+                "author": "WPRuby",
+                "authorURI": "https:\/\/wpruby.com",
+                "description": "Free Shipping for certain product",
+                "title": "WooCommerce Free Shipping Per Product",
+                "networkActive": false,
+                "active": true,
+                "mustUse": false,
+                "dropIns": false
+            },
+            "woo-payment-gateway-paysera\/paysera.php": {
+                "slug": "woo-payment-gateway-paysera\/paysera.php",
+                "name": "WooCommerce Payment Gateway - Paysera",
+                "version": "3.2.8",
+                "pluginURI": "https:\/\/www.paysera.com",
+                "author": "Paysera",
+                "authorURI": "https:\/\/www.paysera.com",
+                "description": "Paysera offers payment and delivery gateway services for your e-shops",
+                "title": "WooCommerce Payment Gateway - Paysera",
+                "networkActive": false,
+                "active": true,
+                "mustUse": false,
+                "dropIns": false
+            },
+            "woocommerce-services\/woocommerce-services.php": {
+                "slug": "woocommerce-services\/woocommerce-services.php",
+                "name": "WooCommerce Shipping & Tax",
+                "version": "2.2.4",
+                "pluginURI": "https:\/\/woocommerce.com\/",
+                "author": "WooCommerce",
+                "authorURI": "https:\/\/woocommerce.com\/",
+                "description": "Hosted services for WooCommerce: automated tax calculation, shipping label printing, and smoother payment setup.",
+                "title": "WooCommerce Shipping & Tax",
+                "networkActive": false,
+                "active": true,
+                "mustUse": false,
+                "dropIns": false
+            },
+            "share-button\/share-button.php": {
+                "slug": "share-button\/share-button.php",
+                "name": "Wordpress Share Buttons",
+                "version": "1.19",
+                "pluginURI": "http:\/\/maxbuttons.com\/share-button",
+                "author": "Max Foundry",
+                "authorURI": "http:\/\/maxfoundry.com",
+                "description": "Wordpress Social Share Buttons lets you easily setup Social Share Buttons on your site",
+                "title": "Wordpress Share Buttons",
+                "networkActive": false,
+                "active": true,
+                "mustUse": false,
+                "dropIns": false
+            },
+            "js_composer\/js_composer.php": {
+                "slug": "js_composer\/js_composer.php",
+                "name": "WPBakery Page Builder",
+                "version": "6.10.0",
+                "pluginURI": "http:\/\/wpbakery.com",
+                "author": "Michael M - WPBakery.com",
+                "authorURI": "http:\/\/wpbakery.com",
+                "description": "Drag and drop page builder for WordPress. Take full control over your WordPress site, build any layout you can imagine \u2013 no programming knowledge required.",
+                "title": "WPBakery Page Builder",
+                "networkActive": false,
+                "active": true,
+                "mustUse": false,
+                "dropIns": false
+            },
+            "wp-fastest-cache\/wpFastestCache.php": {
+                "slug": "wp-fastest-cache\/wpFastestCache.php",
+                "name": "WP Fastest Cache",
+                "version": "1.1.5",
+                "pluginURI": "http:\/\/wordpress.org\/plugins\/wp-fastest-cache\/",
+                "author": "Emre Vona",
+                "authorURI": "https:\/\/www.wpfastestcache.com\/",
+                "description": "The simplest and fastest WP Cache system",
+                "title": "WP Fastest Cache",
+                "networkActive": false,
+                "active": true,
+                "mustUse": false,
+                "dropIns": false
+            },
+            "wp-mail-smtp\/wp_mail_smtp.php": {
+                "slug": "wp-mail-smtp\/wp_mail_smtp.php",
+                "name": "WP Mail SMTP",
+                "version": "3.8.0",
+                "pluginURI": "https:\/\/wpmailsmtp.com\/",
+                "author": "WP Mail SMTP",
+                "authorURI": "https:\/\/wpmailsmtp.com\/",
+                "description": "Reconfigures the <code>wp_mail()<\/code> function to use Gmail\/Mailgun\/SendGrid\/SMTP instead of the default <code>mail()<\/code> and creates an options page to manage the settings.",
+                "title": "WP Mail SMTP",
+                "networkActive": false,
+                "active": true,
+                "mustUse": false,
+                "dropIns": false
+            },
+            "yith-woocommerce-compare\/init.php": {
+                "slug": "yith-woocommerce-compare\/init.php",
+                "name": "YITH WooCommerce Compare",
+                "version": "2.25.0",
+                "pluginURI": "https:\/\/yithemes.com\/themes\/plugins\/yith-woocommerce-compare\/",
+                "author": "YITH",
+                "authorURI": "https:\/\/yithemes.com\/",
+                "description": "The <code><strong>YITH WooCommerce Compare<\/strong><\/code> plugin allow you to compare in a simple and efficient way products on sale in your shop and analyze their main features in a single table. <a href=\"https:\/\/yithemes.com\/\" target=\"_blank\">Get more plugins for your e-commerce shop on <strong>YITH<\/strong><\/a>.",
+                "title": "YITH WooCommerce Compare",
+                "networkActive": false,
+                "active": true,
+                "mustUse": false,
+                "dropIns": false
+            },
+            "yith-woocommerce-wishlist\/init.php": {
+                "slug": "yith-woocommerce-wishlist\/init.php",
+                "name": "YITH WooCommerce Wishlist",
+                "version": "3.20.0",
+                "pluginURI": "https:\/\/yithemes.com\/themes\/plugins\/yith-woocommerce-wishlist\/",
+                "author": "YITH",
+                "authorURI": "https:\/\/yithemes.com\/",
+                "description": "<code><strong>YITH WooCommerce Wishlist<\/strong><\/code> gives your users the possibility to create, fill, manage and share their wishlists allowing you to analyze their interests and needs to improve your marketing strategies. <a href=\"https:\/\/yithemes.com\/\" target=\"_blank\">Get more plugins for your e-commerce on <strong>YITH<\/strong><\/a>",
+                "title": "YITH WooCommerce Wishlist",
+                "networkActive": false,
+                "active": true,
+                "mustUse": false,
+                "dropIns": false
+            }
+        },
+        "themes": {
+            "twentytwentyone": {
+                "slug": "twentytwentyone",
+                "themeName": "Twenty Twenty-One",
+                "version": "1.8",
+                "themeURI": "https:\/\/wordpress.org\/themes\/twentytwentyone\/",
+                "parentTheme": false,
+                "template": "twentytwentyone",
+                "stylesheet": "twentytwentyone",
+                "description": "Twenty Twenty-One is a blank canvas for your ideas and it makes the block editor your best brush. With new block patterns, which allow you to create a beautiful layout in a matter of seconds, this theme\u2019s soft colors and eye-catching \u2014 yet timeless \u2014 design will let your work shine. Take it for a spin! See how Twenty Twenty-One elevates your portfolio, business website, or personal blog.",
+                "author": "the WordPress team",
+                "authorURI": "https:\/\/wordpress.org\/",
+                "tags": [
+                    "one-column",
+                    "accessibility-ready",
+                    "custom-colors",
+                    "custom-menu",
+                    "custom-logo",
+                    "editor-style",
+                    "featured-images",
+                    "footer-widgets",
+                    "block-patterns",
+                    "rtl-language-support",
+                    "sticky-post",
+                    "threaded-comments",
+                    "translation-ready"
+                ],
+                "isAllowed": true,
+                "isActive": false,
+                "defaultTheme": false
+            },
+            "twentytwentythree": {
+                "slug": "twentytwentythree",
+                "themeName": "Twenty Twenty-Three",
+                "version": "1.1",
+                "themeURI": "https:\/\/wordpress.org\/themes\/twentytwentythree",
+                "parentTheme": false,
+                "template": "twentytwentythree",
+                "stylesheet": "twentytwentythree",
+                "description": "Twenty Twenty-Three is designed to take advantage of the new design tools introduced in WordPress 6.1. With a clean, blank base as a starting point, this default theme includes ten diverse style variations created by members of the WordPress community. Whether you want to build a complex or incredibly simple website, you can do it quickly and intuitively through the bundled styles or dive into creation and full customization yourself.",
+                "author": "the WordPress team",
+                "authorURI": "https:\/\/wordpress.org",
+                "tags": [
+                    "one-column",
+                    "custom-colors",
+                    "custom-menu",
+                    "custom-logo",
+                    "editor-style",
+                    "featured-images",
+                    "full-site-editing",
+                    "block-patterns",
+                    "rtl-language-support",
+                    "sticky-post",
+                    "threaded-comments",
+                    "translation-ready",
+                    "wide-blocks",
+                    "block-styles",
+                    "accessibility-ready",
+                    "blog",
+                    "portfolio",
+                    "news"
+                ],
+                "isAllowed": true,
+                "isActive": false,
+                "defaultTheme": true
+            },
+            "twentytwentytwo": {
+                "slug": "twentytwentytwo",
+                "themeName": "Twenty Twenty-Two",
+                "version": "1.4",
+                "themeURI": "https:\/\/wordpress.org\/themes\/twentytwentytwo\/",
+                "parentTheme": false,
+                "template": "twentytwentytwo",
+                "stylesheet": "twentytwentytwo",
+                "description": "Built on a solidly designed foundation, Twenty Twenty-Two embraces the idea that everyone deserves a truly unique website. The theme\u2019s subtle styles are inspired by the diversity and versatility of birds: its typography is lightweight yet strong, its color palette is drawn from nature, and its layout elements sit gently on the page. The true richness of Twenty Twenty-Two lies in its opportunity for customization. The theme is built to take advantage of the Site Editor features introduced in WordPress 5.9, which means that colors, typography, and the layout of every single page on your site can be customized to suit your vision. It also includes dozens of block patterns, opening the door to a wide range of professionally designed layouts in just a few clicks. Whether you\u2019re building a single-page website, a blog, a business website, or a portfolio, Twenty Twenty-Two will help you create a site that is uniquely yours.",
+                "author": "the WordPress team",
+                "authorURI": "https:\/\/wordpress.org\/",
+                "tags": [
+                    "one-column",
+                    "custom-colors",
+                    "custom-menu",
+                    "custom-logo",
+                    "editor-style",
+                    "featured-images",
+                    "full-site-editing",
+                    "block-patterns",
+                    "rtl-language-support",
+                    "sticky-post",
+                    "threaded-comments",
+                    "accessibility-ready"
+                ],
+                "isAllowed": true,
+                "isActive": false,
+                "defaultTheme": false
+            }
+        }
+    },
+    "opts_delete": "[\"duplicator_ui_view_state\",\"duplicator_package_active\",\"duplicator_settings\",\"duplicator_is_pro_enable_notice_dismissed\"]",
+    "brand": {
+        "name": "Duplicator",
+        "isDefault": true,
+        "logo": "<i class=\"fa fa-bolt fa-sm\"><\/i> Duplicator",
+        "enabled": false,
+        "style": []
+    },
+    "overwriteInstallerParams": {
+        "blogname": {
+            "value": "Talis Tales Atelier"
+        }
+    },
+    "installer_base_name": "installer.php.bak",
+    "installer_backup_name": "20230517_talistalesatelier_e3e9f46cb29a75c03891_20230524104819_installer-backup.php",
+    "package_name": "20230517_talistalesatelier_e3e9f46cb29a75c03891_20230524104819_archive.zip",
+    "package_hash": "e3e9f46-24104819",
+    "package_notes": ""
+}

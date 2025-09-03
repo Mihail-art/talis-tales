@@ -1,0 +1,98 @@
+<?php
+/**
+ * The base configuration for WordPress
+ *
+ * The wp-config.php creation script uses this file during the installation.
+ * You don't have to use the web site, you can copy this file to "wp-config.php"
+ * and fill in the values.
+ *
+ * This file contains the following configurations:
+ *
+ * * Database settings
+ * * Secret keys
+ * * Database table prefix
+ * * ABSPATH
+ *
+ * @link https://wordpress.org/documentation/article/editing-wp-config-php/
+ *
+ * @package WordPress
+ */
+
+// ** Database settings - You can get this info from your web host ** //
+/** The name of the database for WordPress */
+define( 'DB_NAME', '' );
+
+/** Database username */
+define( 'DB_USER', '' );
+
+/** Database password */
+define( 'DB_PASSWORD', '' );
+
+/** Database hostname */
+define( 'DB_HOST', '' );
+
+/** Database charset to use in creating database tables. */
+define( 'DB_CHARSET', 'utf8mb4' );
+
+/** The database collate type. Don't change this if in doubt. */
+define( 'DB_COLLATE', '' );
+
+/**#@+
+ * Authentication unique keys and salts.
+ *
+ * Change these to different unique phrases! You can generate these using
+ * the {@link https://api.wordpress.org/secret-key/1.1/salt/ WordPress.org secret-key service}.
+ *
+ * You can change these at any point in time to invalidate all existing cookies.
+ * This will force all users to have to log in again.
+ *
+ * @since 2.6.0
+ */
+define( 'AUTH_KEY',         '[<$;5)JmrA;kTf0gCy~*] }YJ0.yoBP4(1x>%1kPCa<pE[6p=Pi>EV+*3fdQ%Ide' );
+define( 'SECURE_AUTH_KEY',  'Rgu~_E-6L+2oGZ]^E2h<Np3LXWe6S*)UAE~{u!/+4r-[IdP[%TQ!;?Jg|^0zFm:P' );
+define( 'LOGGED_IN_KEY',    '>+;gBYeX+9DRoS503l}OyvyfqWZ5!+-U)_A@3qFMv)]N? d%BY29p7/t,/Xyu]5S' );
+define( 'NONCE_KEY',        '/_#pSlmqB.&NC7>Bw0&eUYJY R0U)qB(?f]];RQ,^xM0=J1dj-(goNd}!rzbgM[v' );
+define( 'AUTH_SALT',        'K@t,KGUFu& +P+}_%8g=%MZ77cQ}B(z3#Px?5&MXBX_2l^%Ns}ptT%(92[;f<MI1' );
+define( 'SECURE_AUTH_SALT', 'Ei^OBMciU])9u Gu/6eg4gH4~O^sp15k-*sT`V=.gF|uC<R5VEfaIXJae xF9>Y4' );
+define( 'LOGGED_IN_SALT',   'wESvy$J;-x:ypQkm<HZe?bP>~n#X,5<5N:9&-iWHf&8S,Tl/Rfd@/FP4CJ Qufg[' );
+define( 'NONCE_SALT',       'VV+V3[[=c4@LNi[/lxnYyknk@D/5w^  zQxnqQX!Ji6wFa$W,A52xyhALL|/TA8[' );
+
+/**#@-*/
+
+/**
+ * WordPress database table prefix.
+ *
+ * You can have multiple installations in one database if you give each
+ * a unique prefix. Only numbers, letters, and underscores please!
+ */
+$table_prefix = 'wp_';
+
+/**
+ * For developers: WordPress debugging mode.
+ *
+ * Change this to true to enable the display of notices during development.
+ * It is strongly recommended that plugin and theme developers use WP_DEBUG
+ * in their development environments.
+ *
+ * For information on other constants that can be used for debugging,
+ * visit the documentation.
+ *
+ * @link https://wordpress.org/documentation/article/debugging-in-wordpress/
+ */
+define('WP_DEBUG', false);
+
+
+/* Add any custom values between this line and the "stop editing" line. */
+
+
+
+define( 'WP_SITEURL', 'https://testdomenweek.help/' );
+/* That's all, stop editing! Happy publishing. */
+
+/** Absolute path to the WordPress directory. */
+if ( ! defined( 'ABSPATH' ) ) {
+	define( 'ABSPATH', dirname(__FILE__) . '/' );
+}
+
+/** Sets up WordPress vars and included files. */
+require_once ABSPATH . 'wp-settings.php';

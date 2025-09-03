@@ -1,0 +1,1098 @@
+# Translation of Plugins - EWWW Image Optimizer - Stable (latest release) in Ukrainian
+# This file is distributed under the same license as the Plugins - EWWW Image Optimizer - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2022-08-18 15:26:07+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n % 10 == 1 && n % 100 != 11) ? 0 : ((n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14)) ? 1 : 2);\n"
+"X-Generator: GlotPress/4.0.0-alpha.3\n"
+"Language: uk_UA\n"
+"Project-Id-Version: Plugins - EWWW Image Optimizer - Stable (latest release)\n"
+
+#: common.php:13939
+msgid "Exclude Images"
+msgstr "Виключити зображення"
+
+#: common.php:12115
+msgid "Done"
+msgstr "Зроблено"
+
+#: common.php:11981
+msgid "Next"
+msgstr "Далі"
+
+#: common.php:12590
+msgid "Enable WebP conversion."
+msgstr "Увімкнути конвертацію WebP."
+
+#: common.php:2459
+msgid "Tools"
+msgstr "Інструменти"
+
+#. translators: s: Installation Instructions (link)
+#. translators: %s: Installation Instructions
+#: unique.php:419 unique.php:430
+msgid "For more details, see the %s."
+msgstr "Для отримання додаткової інформації див. %s."
+
+#: bulk.php:212 bulk.php:214
+msgid "Search"
+msgstr "Пошук"
+
+#: common.php:13213 common.php:13375
+msgid "Exclusions"
+msgstr "Вилучення"
+
+#: aux-optimize.php:279
+msgid "file not found"
+msgstr "Файл не знайдено"
+
+#. translators: 1: current page in list of images 2: total pages for list of
+#. images
+#: aux-optimize.php:141 bulk.php:223
+msgid "page %1$d of %2$d"
+msgstr "Сторінка %1$d з %2$d"
+
+#. translators: %s: number of images
+#. translators: %s: number of images, formatted for locale
+#: aux-optimize.php:1747 bulk.php:515
+msgid "Optimize %s images"
+msgstr "Оптимізовано %s зображень"
+
+#: bulk.php:77 bulk.php:544 classes/class-ewww-flag.php:183
+#: classes/class-ewww-nextgen.php:732
+msgid "Clear Queue"
+msgstr "Очистити чергу"
+
+#: common.php:11896 common.php:12827 common.php:13062 common.php:13434
+msgid "Easy IO"
+msgstr "Easy IO"
+
+#. translators: %s: Easy Mode
+#: common.php:12943
+msgid "Easy Mode"
+msgstr "Простий режим"
+
+#: unique.php:3064
+msgid "Could not find file."
+msgstr "Неможливо знайти файл."
+
+#: bulk.php:494
+msgid "WebP Only"
+msgstr "Лише WebP"
+
+#: common.php:10129
+msgid "Not optimized"
+msgstr "Не оптимізовано"
+
+#: aux-optimize.php:212 aux-optimize.php:264 aux-optimize.php:303
+msgid "Remove from history"
+msgstr "Видалити з історії"
+
+#: bulk.php:454 classes/class-ewww-flag.php:163
+#: classes/class-ewww-nextgen.php:712
+msgid "View optimization history."
+msgstr "Переглянути історію оптимізації."
+
+#: common.php:13245
+msgid "Resize Images"
+msgstr "Змінити розмір зображень"
+
+#: common.php:12908 common.php:12914 common.php:14325
+msgid "Contribute"
+msgstr "Допомогти"
+
+#: common.php:12907 common.php:12913 common.php:14247
+msgid "Support"
+msgstr "Підтримка"
+
+#: common.php:14331
+msgid "Write a review"
+msgstr "Написати відгук"
+
+#: common.php:12008 common.php:12014 common.php:12818 common.php:13307
+msgid "Lazy Load"
+msgstr "Ліниве завантаження"
+
+#: common.php:14330
+msgid "Translate EWWW I.O."
+msgstr "Перекладіть EWWW I.O."
+
+#. Author of the plugin
+msgid "Exactly WWW"
+msgstr "Exactly WWW"
+
+#: classes/class-ewwwio-gd-editor.php:159
+#: classes/class-ewwwio-imagick-editor.php:220
+msgid "Could not calculate resized image dimensions"
+msgstr "Не можу визначити розмір зображення"
+
+#: common.php:13733 common.php:13760
+msgid "Premium"
+msgstr "Преміум"
+
+#: common.php:7701
+msgid "File is not an image."
+msgstr "Файл не є зображенням."
+
+#: common.php:13736 common.php:13763
+msgid "Premium Plus"
+msgstr "Преміум плюс"
+
+#: classes/class-ewwwio-gd-editor.php:213
+#: classes/class-ewwwio-gd-editor.php:255
+#: classes/class-ewwwio-imagick-editor.php:340
+msgid "Image resize failed."
+msgstr "Зміна розміру зображення не вдалося."
+
+#: common.php:12903 common.php:13882
+msgid "Advanced"
+msgstr "Додатково"
+
+#: common.php:12901 common.php:12912 common.php:12933
+msgid "Basic"
+msgstr "Basic"
+
+#: common.php:14241
+msgid "WebP"
+msgstr "WebP"
+
+#: common.php:14417 common.php:14422
+msgid "Help"
+msgstr "Допомога"
+
+#: common.php:12905 common.php:14163
+msgid "Convert"
+msgstr "Конвертувати"
+
+#: common.php:12507
+msgid "Install jpegtran."
+msgstr "Встановити jpegtran."
+
+#: common.php:12676
+msgid "Optimization Status"
+msgstr "Статус оптимізації"
+
+#: common.php:13010
+msgid "Purchase more"
+msgstr "Придбати ще"
+
+#: common.php:12559
+msgid "Install gifsicle."
+msgstr "Встановити gifsicle."
+
+#: common.php:12546
+msgid "Install pngquant."
+msgstr "Встановити pngquant."
+
+#: common.php:12533
+msgid "Install pngout"
+msgstr "Встановити pngout"
+
+#: common.php:12520
+msgid "Install optipng."
+msgstr "Встановити optipng."
+
+#: common.php:12572
+msgid "Install WebP."
+msgstr "Встановіть WebP."
+
+#: aux-optimize.php:43 common.php:14312
+msgid "Copy"
+msgstr "Копіювати"
+
+#: common.php:13015
+msgid "View Usage"
+msgstr "Переглянути використання"
+
+#: common.php:13162
+msgid "Temporarily disabled."
+msgstr "Тимчасово вимкнено."
+
+#: common.php:12906
+msgid "Overrides"
+msgstr "Перевизначення"
+
+#: common.php:12781 common.php:12788
+msgid "Re-test"
+msgstr "Перетестувати"
+
+#: common.php:11208
+msgid "Removal failed"
+msgstr "Видалення не вдалося"
+
+#: common.php:11206
+msgid "Removal successful"
+msgstr "Видалення успішне"
+
+#: common.php:12904 common.php:14017
+msgid "Resize"
+msgstr "Змінити розмір"
+
+#: common.php:11933 common.php:13118 common.php:13159
+msgid "Verified"
+msgstr "Підтверджено"
+
+#: bulk.php:842
+msgid "more..."
+msgstr "детальніше.."
+
+#: common.php:13002
+msgid "Remove API key"
+msgstr "Видалити API ключ"
+
+#. translators: %s: Documentation (link)
+#: common.php:12201 common.php:14249
+msgid "Documentation"
+msgstr "Документація"
+
+#: classes/class-ewwwio-tracking.php:389 common.php:2418
+msgid "Do not allow"
+msgstr "Не дозволити"
+
+#: classes/class-ewwwio-tracking.php:387 common.php:2261
+msgid "Learn more."
+msgstr "Вивчити більше."
+
+#: classes/class-ewwwio-tracking.php:388 common.php:2417
+msgid "Allow"
+msgstr "Дозволити"
+
+#: common.php:13253
+msgid "in pixels"
+msgstr "у пікселях"
+
+#: common.php:10292
+msgid "Savings"
+msgstr "Збергіаю"
+
+#: common.php:10292
+msgid "Image Size"
+msgstr "Розмір зображення"
+
+#. translators: %s: human-readable file size
+#: common.php:10333
+msgid "Total Size: %s"
+msgstr "Загальний розмір: %s"
+
+#: aux-optimize.php:1380 aux-optimize.php:1431 bulk.php:1669
+msgid "Stage 2, please wait."
+msgstr "Крок 2, будь ласка, зачекайте."
+
+#. translators: %s: number of images
+#: bulk.php:512 bulk.php:1657
+msgid "Stage 1, %s items left to scan."
+msgstr "Крок 1, %s елементів лишилося зісканувати."
+
+#: common.php:2461
+msgid "Reset Counters"
+msgstr "Скинути лічильники"
+
+#: common.php:13621
+msgid "WebP URLs"
+msgstr "WebP URL посилання"
+
+#: common.php:13656
+msgid "Force WebP"
+msgstr "Примусове WebP"
+
+#: bulk.php:274 bulk.php:841 classes/class-ewww-flag.php:711
+#: classes/class-ewww-nextcellent.php:697 classes/class-ewww-nextgen.php:387
+#: common.php:3303
+msgid "Restoring"
+msgstr "Відновлення"
+
+#. translators: %d: number of minutes
+#: classes/class-ewwwio-background-process.php:423
+msgid "Every %d Minutes"
+msgstr "Кожні %d хвилин"
+
+#: classes/class-ewww-flag.php:827 classes/class-ewww-nextcellent.php:373
+#: classes/class-ewww-nextgen.php:536 common.php:9949 common.php:10027
+msgid "In Progress"
+msgstr "В процесі"
+
+#: common.php:14036
+msgid "Allow resizing of existing Media Library images."
+msgstr "Дозволяє змінити розмір існуючих зображень Галереї."
+
+#: common.php:12043 common.php:13249
+msgid "Max Width"
+msgstr "Максимальна Ширина"
+
+#: unique.php:2500
+msgid "PNG optimization is disabled"
+msgstr "PNG оптимізація вимкнена"
+
+#: unique.php:2797
+msgid "GIF optimization is disabled"
+msgstr "GIF оптимізація вимкнена"
+
+#: unique.php:2210
+msgid "JPG optimization is disabled"
+msgstr "JPG оптимізація вимкнена"
+
+#: common.php:13716
+msgid "JPG Optimization Level"
+msgstr "JPG рівень оптимізації"
+
+#: common.php:13722 common.php:13749 common.php:13776 common.php:13792
+#: common.php:13812
+msgid "No Compression"
+msgstr "Без стиснення"
+
+#: common.php:13743
+msgid "PNG Optimization Level"
+msgstr "Рівень оптимізації PNG"
+
+#: common.php:13770
+msgid "GIF Optimization Level"
+msgstr "Рівень оптимізації GIF"
+
+#: common.php:13786
+msgid "PDF Optimization Level"
+msgstr "Рівень оптимізації PDF"
+
+#: common.php:14041
+msgid "Resize Other Images"
+msgstr "Змінити розміри інших зображень"
+
+#: common.php:12045 common.php:13251
+msgid "Max Height"
+msgstr "Максимальна висота"
+
+#: common.php:14031
+msgid "Resize Existing Images"
+msgstr "Змінити розмір існуючих зображень"
+
+#: classes/class-ewww-flag.php:540 classes/class-ewww-nextcellent.php:551
+#: classes/class-ewww-nextgen.php:890
+msgid "Error retrieving list of images"
+msgstr "Не вдалося отримати список зображень"
+
+#: bulk.php:838 classes/class-ewww-flag.php:144
+#: classes/class-ewww-nextcellent.php:434 classes/class-ewww-nextgen.php:693
+msgid "Last Image Optimized"
+msgstr "Останнє зображення оптимізоване"
+
+#: bulk.php:445 classes/class-ewww-flag.php:154
+#: classes/class-ewww-nextcellent.php:444 classes/class-ewww-nextgen.php:703
+msgid "Optimization Log"
+msgstr "Лог оптимізації"
+
+#: bulk.php:1995 bulk.php:1997
+msgid "Could not find image"
+msgstr "Не знайдено зображення"
+
+#: unique.php:1510 unique.php:1537 unique.php:1564 unique.php:1591
+#: unique.php:1618 unique.php:1664
+msgid "unknown"
+msgstr "невідомий"
+
+#: common.php:10054
+msgid "Run WebP upgrade"
+msgstr "Запустити WebP оновлення"
+
+#: common.php:12763
+msgid "S3 Image Optimizer"
+msgstr "S3 Image Optimizer"
+
+#. translators: used for Bulk Optimize progress bar, like so: Optimized 32/346
+#: bulk.php:837 bulk.php:2075 bulk.php:2078 classes/class-ewww-flag.php:320
+#: classes/class-ewww-nextcellent.php:527 classes/class-ewww-nextgen.php:867
+#: common.php:6992
+msgid "Optimized"
+msgstr "Оптимізовано"
+
+#: classes/class-ewww-nextgen.php:740
+msgid "Debugging Information"
+msgstr "Інформація для налагодження"
+
+#: unique.php:3227 unique.php:3278 unique.php:3407
+msgid "extraction of files failed"
+msgstr "виникла помилка при вилученні файлів"
+
+#. translators: %s: Image filename
+#: unique.php:2010
+msgid "Could not find %s"
+msgstr "Неможливо знайти %s"
+
+#. translators: %s: Image filename
+#: unique.php:2016
+msgid "%s is not writable"
+msgstr "%s недоступно для запису"
+
+#. translators: 1: type of images, like media, or nextgen 2: number of seconds
+#: classes/class-ewwwio-cli.php:88
+msgctxt "string will be something like \"media\" or \"nextgen\""
+msgid "Optimizing %1$s with a %2$d second pause between images."
+msgstr "Оптимізуємо %1$s з %2$d сек паузою між зображеннями."
+
+#: classes/class-ewwwio-cli.php:75
+msgid "Forcing re-optimization of previously processed images."
+msgstr "Примусова оптимізація раніше оброблених зображень."
+
+#: classes/class-ewwwio-cli.php:102 classes/class-ewwwio-cli.php:156
+#: classes/class-ewwwio-cli.php:181 classes/class-ewwwio-cli.php:204
+msgid "Bulk status has been reset, starting from the beginning."
+msgstr "Загальний статус оптимізації скинутий, починаємо з початку."
+
+#: classes/class-ewwwio-cli.php:223
+msgid "Bulk status has been reset, the next bulk operation will start from the beginning."
+msgstr "Загальний статус оптимізації скинутий, наступна оптимізація буде ініційована з самого початку."
+
+#: classes/class-ewwwio-cli.php:225
+msgid "Please specify a valid library option, see \"wp-cli help ewwwio optimize\" for more information."
+msgstr "Будь ласка, вкажіть коректну бібліотеку, дивіться довідку плагіну для більшої інформації (\"wp-cli help ewwwio optimize\")."
+
+#: classes/class-ewwwio-cli.php:198
+msgid "NextGEN/Nextcellent not installed."
+msgstr "NextGEN/Nextcellent не встановлено."
+
+#: classes/class-ewwwio-cli.php:214
+msgid "Grand Flagallery not installed."
+msgstr "Grand Flagallery не встановлена."
+
+#: common.php:14165
+msgid "Conversion is only available for images in the Media Library (except WebP). By default, all images have a link available in the Media Library for one-time conversion. Turning on individual conversion operations below will enable conversion filters any time an image is uploaded or modified."
+msgstr "Конвертація доступна тільки для зображень з Бібліотеки Зображень (крім WebP). За замовчанням у кожного файлу є опція ручної конвертації. Включення індивідуальних налаштувань нижче створить спеціальні фільтри, що спрацьовують при завантаженні або зміні файлу."
+
+#: common.php:14166
+msgid "NOTE:"
+msgstr "ВАЖЛИВО:"
+
+#: common.php:14166
+msgid "The plugin will attempt to update image locations for any posts that contain the images. You may still need to manually update locations/urls for converted images."
+msgstr "Плагін спробує оновити шлях до нового зображенню у всіх записах, де воно використано. Однак, може знадобитися ручне оновлення URL файлу де це необхідно."
+
+#: common.php:14172
+msgid "Hide Conversion Links"
+msgstr "Сховати посилання на конвертування"
+
+#: common.php:14177
+msgid "Site or Network admins can use this to prevent other users from using the conversion links in the Media Library which bypass the settings below."
+msgstr "Адміністратори можуть використовувати цю опцію для запобігання конвертації файлів з бібліотеки зображень самими користувачами."
+
+#: bulk.php:132 common.php:14182
+msgid "Delete Originals"
+msgstr "Видалити оригінали"
+
+#: common.php:14187
+msgid "This will remove the original image from the server after a successful conversion."
+msgstr "Видалити оригінал зображення з сервера після вдалої конвертації."
+
+#: common.php:14197
+msgid "Removes metadata and increases cpu usage dramatically."
+msgstr "Видаляє МЕТА-дані і значно збільшує використання процесора."
+
+#: common.php:14198
+msgid "PNG is generally much better than JPG for logos and other images with a limited range of colors. Checking this option will slow down JPG processing significantly, and you may want to enable it only temporarily."
+msgstr "Формат PNG (краще, ніж JPG) підходить для лого та зображень з обмеженою кількістю кольорів. Активація опції істотно сповільнить процес обробки JPG. Можливо, цю функцію варто використовувати тимчасово."
+
+#: common.php:14208
+msgid "This is not a lossless conversion."
+msgstr "Це не конвертація без втрат (lossless)."
+
+#: common.php:14209
+msgid "JPG is generally much better than PNG for photographic use because it compresses the image and discards data. PNGs with transparency are not converted by default."
+msgstr "Формат JPG (краще, ніж PNG) підходить для фотографій, так як при стисненні зображення видаляються зайві дані. Прозорі PNG НЕ конвертуються."
+
+#: common.php:14210
+msgid "JPG Background Color:"
+msgstr "Колір фону JPG:"
+
+#: common.php:14212
+msgid "HEX format (#123def)"
+msgstr "HEX формат (#123def)"
+
+#: common.php:14213
+msgid "Background color is used only if the PNG has transparency. Leave this value blank to skip PNGs with transparency."
+msgstr "Фоновий колір використовується тільки для прозорих PNG. Залиште поле порожнім, щоб пропускати такі зображення."
+
+#: common.php:13980
+msgid "Valid values are 1-100."
+msgstr "Допустимі значення 1-100."
+
+#: common.php:14223
+msgid "No warnings here, just do it."
+msgstr "Ніяких попереджень, просто зробіть це."
+
+#: common.php:14224
+msgid "PNG is generally better than GIF, but animated images cannot be converted."
+msgstr "Формат PNG в цілому краще ніж GIF, але анімовані зображення не можна конвертувати."
+
+#: common.php:12983 common.php:14148 common.php:14359
+msgid "Save Changes"
+msgstr "Зберегти Зміни"
+
+#: common.php:13570
+msgid "The image to the right will display a WebP image with WEBP in white text, if your site is serving WebP images and your browser supports WebP."
+msgstr "Зображення праворуч виводить WebP файл з WEBP в білому тексті, якщо сервер працює з WebP і браузер підтримує даний тип файлів."
+
+#: common.php:13573
+msgid "Insert Rewrite Rules"
+msgstr "Введіть правила для перезапису посилань (Rewrite Rules)"
+
+#: unique.php:407
+msgid "EWWW Image Optimizer could not create the tool folder"
+msgstr "EWWW Image Optimizer не може створити директорію для утиліт"
+
+#: unique.php:407
+msgid "Please adjust permissions or create the folder"
+msgstr "Змініть права доступу або створіть директорію власноруч"
+
+#. translators: %s: Folder location where executables should be installed
+#: unique.php:416 unique.php:428
+msgid "EWWW Image Optimizer could not install tools in %s"
+msgstr "EWWW Image Optimizer не може встановити утиліти в %s"
+
+#: unique.php:1993 unique.php:2093 unique.php:2098
+msgid "Optimization skipped"
+msgstr "Оптимізація пропущена"
+
+#: unique.php:3217 unique.php:3266 unique.php:3291
+msgid "could not move pngout"
+msgstr "переміщення pngout не можливе "
+
+#: unique.php:3222 unique.php:3271 unique.php:3398
+msgid "could not set permissions"
+msgstr "неможливо встановити права доступу "
+
+#. Translators: %s: The compression results/savings
+#. translators: %s: compression results
+#: classes/class-ewww-flag.php:636 classes/class-ewwwio-cli.php:642
+msgid "Optimized size – %s"
+msgstr "Оптимізовано - %s"
+
+#. Translators: %s: The compression results/savings
+#. translators: %s: compression results
+#: classes/class-ewww-flag.php:645 classes/class-ewwwio-cli.php:650
+msgid "Thumbnail – %s"
+msgstr "Мініатюра - %s"
+
+#: classes/class-ewww-flag.php:685 classes/class-ewww-nextcellent.php:672
+#: classes/class-ewww-nextgen.php:1025 classes/class-ewwwio-cli.php:588
+#: classes/class-ewwwio-cli.php:667 classes/class-ewwwio-cli.php:768
+#: classes/class-ewwwio-cli.php:838
+msgid "Finished Optimization!"
+msgstr "Оптимізацію виконано!"
+
+#: mwebp.php:21
+msgid "The migration is split into two parts. First, the plugin needs to scan all folders for webp images. Once it has obtained the list of images to rename, it will proceed with the renaming"
+msgstr "Перенесення ділиться на дві частини. Перша - плагін сканує директорії в пошуках WebP зображень. Після складання списку для перейменування, починаеться сам процес"
+
+#: mwebp.php:22 mwebp.php:33
+msgid "Start Migration"
+msgstr "Початок Переносу"
+
+#: mwebp.php:122
+msgid "Scanning"
+msgstr "Сканування"
+
+#. translators: %d: number of images
+#: mwebp.php:147
+msgid "%d Webp images left to rename."
+msgstr "%d WebP зображень залишилося перейменувати."
+
+#: mwebp.php:235
+msgid "Skipped:"
+msgstr "Пропущені:"
+
+#. Translators: %s: The compression results/savings
+#. translators: %s: compression results
+#: classes/class-ewww-nextcellent.php:631 classes/class-ewww-nextgen.php:977
+#: classes/class-ewwwio-cli.php:741 classes/class-ewwwio-cli.php:820
+msgid "Full size - %s"
+msgstr "Повний розмір - %s"
+
+#. Translators: %s: The compression results/savings
+#. translators: %s: compression results
+#: classes/class-ewww-nextcellent.php:634 classes/class-ewww-nextgen.php:981
+#: classes/class-ewwwio-cli.php:745 classes/class-ewwwio-cli.php:823
+msgid "Thumbnail - %s"
+msgstr "Мініатюра - %s"
+
+#. Plugin Name of the plugin
+msgid "EWWW Image Optimizer"
+msgstr "EWWW Image Optimizer"
+
+#. Plugin URI of the plugin
+msgid "https://wordpress.org/plugins/ewww-image-optimizer/"
+msgstr "https://uk.wordpress.org/plugins/ewww-image-optimizer/"
+
+#. Author URI of the plugin
+msgid "https://ewww.io/"
+msgstr "https://ewww.io/"
+
+#: bulk.php:2254
+msgid "Write a Review"
+msgstr "Написати відгук"
+
+#: classes/class-ewwwio-install-cloud.php:76 unique.php:3158 unique.php:3321
+msgid "You do not have permission to install image optimizer utilities."
+msgstr "У вас немає прав доступу на встановлення утиліт для оптимізації зображення."
+
+#: common.php:11997 common.php:13975
+msgid "JPG Quality Level"
+msgstr "Рівень якості JPG"
+
+#: common.php:13535
+msgid "WebP Rules verified successfully"
+msgstr "Правила WebP перевірено успішно"
+
+#: aux-optimize.php:94 aux-optimize.php:327 aux-optimize.php:360
+#: aux-optimize.php:402 aux-optimize.php:469 aux-optimize.php:488
+#: aux-optimize.php:546 aux-optimize.php:647 aux-optimize.php:845
+#: aux-optimize.php:882 aux-optimize.php:926 aux-optimize.php:1125
+#: aux-optimize.php:1155 bulk.php:1033 bulk.php:1687 bulk.php:1706
+#: bulk.php:1922 bulk.php:2207 bulk.php:2240 classes/class-eio-backup.php:424
+#: classes/class-ewww-flag.php:588 classes/class-ewww-flag.php:678
+#: classes/class-ewww-nextcellent.php:598
+#: classes/class-ewww-nextcellent.php:665 classes/class-ewww-nextgen.php:939
+#: classes/class-ewww-nextgen.php:1019 common.php:4487 common.php:5023
+#: common.php:5081 common.php:5147 common.php:5282 common.php:5430
+#: common.php:6920 mwebp.php:133 mwebp.php:227
+msgid "Access token has expired, please reload the page."
+msgstr "Маркер доступу закінчився, будь ласка, перезавантажте сторінку."
+
+#: aux-optimize.php:378 aux-optimize.php:1784 bulk.php:1028
+#: classes/class-ewww-flag.php:90 classes/class-ewww-flag.php:436
+#: classes/class-ewww-flag.php:439 classes/class-ewww-flag.php:506
+#: classes/class-ewww-flag.php:509 classes/class-ewww-flag.php:529
+#: classes/class-ewww-nextcellent.php:172
+#: classes/class-ewww-nextcellent.php:175
+#: classes/class-ewww-nextcellent.php:215
+#: classes/class-ewww-nextcellent.php:218
+#: classes/class-ewww-nextcellent.php:539 classes/class-ewww-nextgen.php:273
+#: classes/class-ewww-nextgen.php:276 classes/class-ewww-nextgen.php:343
+#: classes/class-ewww-nextgen.php:346 classes/class-ewww-nextgen.php:879
+#: common.php:1028 common.php:1042 common.php:4307 common.php:4310
+#: common.php:4329 common.php:4332 common.php:5019 common.php:5078
+#: common.php:5144 common.php:5279 common.php:5427 common.php:10609
+#: common.php:10623 common.php:10637 common.php:10652 common.php:10667
+#: common.php:11167 common.php:11170 common.php:11200 common.php:11203
+#: common.php:14483 common.php:14523 common.php:14556 common.php:14559
+#: common.php:14597 common.php:14723 common.php:14726 common.php:14812
+#: common.php:14829 common.php:14845 mwebp.php:112 unique.php:621
+msgid "Access denied."
+msgstr "Доступ заборонено."
+
+#: common.php:9776
+msgid "Azure Storage image"
+msgstr "Зображення Azure Storage"
+
+#: aux-optimize.php:181 common.php:9784
+msgid "Amazon S3 image"
+msgstr "Зображення Amazon S3"
+
+#: classes/class-ewww-flag.php:315 classes/class-ewww-nextcellent.php:522
+#: classes/class-ewww-nextgen.php:862
+msgid "Operation timed out, you may need to increase the max_execution_time for PHP"
+msgstr "Перевищений час очікування, збільште параметр max_execution_time в налаштуваннях PHP"
+
+#: bulk.php:2024 classes/class-ewww-flag.php:616
+#: classes/class-ewww-nextcellent.php:617 classes/class-ewww-nextgen.php:965
+#: common.php:6301 common.php:6972 common.php:6976
+msgid "License Exceeded"
+msgstr "Ліцензія Закінчилась"
+
+#: bulk.php:830 classes/class-ewww-flag.php:316
+#: classes/class-ewww-nextcellent.php:523 classes/class-ewww-nextgen.php:863
+msgid "Optimization stopped, reload page to resume."
+msgstr "Оптимізація зупинена, обновіть сторінку, щоб продовжити."
+
+#: bulk.php:831 classes/class-ewww-flag.php:317
+#: classes/class-ewww-nextcellent.php:524 classes/class-ewww-nextgen.php:864
+msgid "Operation Interrupted"
+msgstr "Операція Перервана"
+
+#: classes/class-ewww-flag.php:318 classes/class-ewww-nextcellent.php:525
+#: classes/class-ewww-nextgen.php:865
+msgid "Temporary failure, seconds left to retry:"
+msgstr "Збій операції, повторна спроба через:"
+
+#: bulk.php:271 bulk.php:835 classes/class-ewww-flag.php:319
+#: classes/class-ewww-nextcellent.php:526 classes/class-ewww-nextgen.php:866
+msgid "Could not remove image from table."
+msgstr "Неможливо видалити зображення з таблиці."
+
+#: bulk.php:432 bulk.php:442 classes/class-ewww-flag.php:141
+#: classes/class-ewww-flag.php:151 classes/class-ewww-nextcellent.php:431
+#: classes/class-ewww-nextcellent.php:441 classes/class-ewww-nextgen.php:690
+#: classes/class-ewww-nextgen.php:700
+msgid "Click to toggle"
+msgstr "Натисніть, щоб переключити"
+
+#: common.php:14052 common.php:14071
+msgid "Disable Resizes"
+msgstr "Вимкнути зміну розмірів"
+
+#: common.php:14084
+msgid "Disable Optimization"
+msgstr "Вимкнути Оптимізацію"
+
+#: common.php:14087
+msgid "Disable Creation"
+msgstr "Вимкнути Створення"
+
+#. translators: 1: Number of image credits for the compression API
+#: common.php:5711 common.php:5718
+msgid "%1$d image credit remaining."
+msgid_plural "%1$d image credits remaining."
+msgstr[0] "%1$d інформація о зображеннях залишилась."
+msgstr[1] "%1$d інформації о зображеннях залишилась."
+msgstr[2] "%1$d інформацій о зображеннях залишилась."
+
+#. translators: %d: number of images
+#: bulk.php:827
+msgid "%d images"
+msgstr "%d зображень"
+
+#: bulk.php:342 classes/class-ewww-flag.php:125
+#: classes/class-ewww-nextgen.php:674
+msgid "Resume previous optimization"
+msgstr "Продовжити останню оптимізацію"
+
+#: bulk.php:524
+msgid "There are no images to optimize."
+msgstr "Не виявлено файлів, що вимагають оптимізації."
+
+#: classes/class-ewwwio-cli.php:110 classes/class-ewwwio-cli.php:163
+msgid "Scanning, this could take a while"
+msgstr "Сканування, це може зайняти деякий час"
+
+#: classes/class-ewww-nextcellent.php:460
+msgid "If you would like to start over again, press the Reset Status button to reset the bulk operation status."
+msgstr "Якщо потрібно провести повну оптимізацію повторно, натисніть кнопку \"Скинути статус оптимізації\"."
+
+#: classes/class-ewww-nextcellent.php:464
+msgid "Reset Status"
+msgstr "Скинути статус оптимізації"
+
+#: bulk.php:49
+msgid "Show Optimized Images"
+msgstr "Показати оптимізовані зображення"
+
+#: common.php:6636 common.php:6749
+msgid "Previously Optimized"
+msgstr "Оптимізовані Раніше"
+
+#: classes/class-ewww-image.php:913 common.php:6853
+msgid "No savings"
+msgstr "Не оптимізувати"
+
+#: classes/class-ewww-nextgen.php:293 common.php:4345 common.php:4351
+#: common.php:6637 unique.php:3014
+msgid "License exceeded"
+msgstr "Ліцензія закінчилась"
+
+#: aux-optimize.php:148
+msgid "Filename"
+msgstr "Файл"
+
+#: aux-optimize.php:149
+msgid "Image Type"
+msgstr "Тип"
+
+#: aux-optimize.php:151 classes/class-ewww-flag.php:723
+#: classes/class-ewww-nextcellent.php:268 classes/class-ewww-nextgen.php:400
+#: classes/class-ewww-nextgen.php:426 classes/class-ewww-nextgen.php:429
+#: common.php:9720
+msgid "Image Optimizer"
+msgstr "Оптимізатор"
+
+#. translators: %s: human-readable filesize
+#. translators: %s: size of the image
+#: aux-optimize.php:185 aux-optimize.php:223 aux-optimize.php:276
+#: common.php:10134
+msgid "Image Size: %s"
+msgstr "Розмір: %s"
+
+#: bulk.php:1721 bulk.php:1723 bulk.php:2174 bulk.php:2176
+#: classes/class-ewww-flag.php:549 classes/class-ewww-flag.php:551
+#: classes/class-ewww-flag.php:659 classes/class-ewww-flag.php:661
+#: classes/class-ewww-flag.php:710 classes/class-ewww-nextcellent.php:560
+#: classes/class-ewww-nextcellent.php:562
+#: classes/class-ewww-nextcellent.php:647
+#: classes/class-ewww-nextcellent.php:649
+#: classes/class-ewww-nextcellent.php:696 classes/class-ewww-nextgen.php:386
+#: classes/class-ewww-nextgen.php:898 classes/class-ewww-nextgen.php:900
+#: classes/class-ewww-nextgen.php:1001 classes/class-ewww-nextgen.php:1003
+#: common.php:3302 common.php:7012
+msgid "Optimizing"
+msgstr "Оптимізація"
+
+#: aux-optimize.php:1791 bulk.php:275 bulk.php:2252
+#: classes/class-ewwwio-cli.php:375 classes/class-ewwwio-cli.php:441
+#: classes/class-ewwwio-cli.php:572 mwebp.php:239
+msgid "Finished"
+msgstr "Закінчено"
+
+#: bulk.php:299 classes/class-ewww-flag.php:59 classes/class-ewww-flag.php:66
+#: classes/class-ewww-flag.php:73 classes/class-ewww-flag.php:111
+#: classes/class-ewww-nextcellent.php:49 classes/class-ewww-nextcellent.php:405
+#: classes/class-ewww-nextgen.php:68 classes/class-ewww-nextgen.php:660
+#: classes/class-ewww-nextgen.php:1039 common.php:3181 common.php:10682
+msgid "Bulk Optimize"
+msgstr "Масова Оптимізація"
+
+#: bulk.php:336 bulk.php:339 classes/class-ewww-flag.php:123
+#: classes/class-ewww-nextcellent.php:414 classes/class-ewww-nextgen.php:672
+msgid "Start optimizing"
+msgstr "Почати оптимізацію"
+
+#: classes/class-ewww-nextcellent.php:416
+msgid "Resume previous bulk operation"
+msgstr "Продовжити минулу масову оптимізацію"
+
+#: bulk.php:420
+msgid "Importing"
+msgstr "Імпортування"
+
+#: bulk.php:426 classes/class-ewww-flag.php:135
+#: classes/class-ewww-nextcellent.php:425 classes/class-ewww-nextgen.php:684
+msgid "Stop Optimizing"
+msgstr "Зупинити Оптимізацію"
+
+#: bulk.php:451 classes/class-ewww-flag.php:160
+#: classes/class-ewww-nextgen.php:709
+msgid "Force re-optimize"
+msgstr "Примусова повторна оптимізація"
+
+#: bulk.php:348 classes/class-ewww-flag.php:107
+#: classes/class-ewww-nextcellent.php:400 classes/class-ewww-nextgen.php:655
+#: classes/class-ewwwio-cli.php:616 classes/class-ewwwio-cli.php:712
+msgid "You do not appear to have uploaded any images yet."
+msgstr "У бібліотеці поки що немає зображень."
+
+#: classes/class-ewww-nextcellent.php:451
+msgid "Previously optimized images will be skipped by default."
+msgstr "Раніше оптимізовані зображення будуть пропущені."
+
+#: classes/class-ewww-flag.php:626 classes/class-ewww-nextcellent.php:628
+#: classes/class-ewww-nextgen.php:970 classes/class-ewwwio-cli.php:632
+#: classes/class-ewwwio-cli.php:733 classes/class-ewwwio-cli.php:817
+msgid "Optimized image:"
+msgstr "Оптимізовані:"
+
+#. Translators: %s: The compression results/savings
+#. translators: %s: compression results
+#: classes/class-ewww-flag.php:628 classes/class-ewwwio-cli.php:634
+msgid "Full size – %s"
+msgstr "Розмір – %s"
+
+#: common.php:2239
+msgid "Settings saved"
+msgstr "Налаштування збережено"
+
+#: common.php:3185 mwebp.php:19
+msgid "Migrate WebP Images"
+msgstr "Перенесення WebP зображень"
+
+#: common.php:3337
+msgid "Settings"
+msgstr "Налаштування"
+
+#: classes/class-ewww-flag.php:428 classes/class-ewww-flag.php:431
+#: classes/class-ewww-flag.php:497 classes/class-ewww-flag.php:500
+#: classes/class-ewww-nextcellent.php:163
+#: classes/class-ewww-nextcellent.php:166
+#: classes/class-ewww-nextcellent.php:206
+#: classes/class-ewww-nextcellent.php:209 classes/class-ewww-nextgen.php:264
+#: classes/class-ewww-nextgen.php:267 classes/class-ewww-nextgen.php:334
+#: classes/class-ewww-nextgen.php:337
+msgid "No attachment ID was provided."
+msgstr "ID додатку не вказано."
+
+#: bulk.php:273 bulk.php:840 classes/class-ewww-image.php:971
+msgid "Original Restored"
+msgstr "Відновлено оригінал"
+
+#. translators: 1: Number of image credits used 2: Number of image credits
+#. available 3: days until subscription renewal
+#: common.php:5726
+msgid "used %1$d of %2$d, usage will reset in %3$d day."
+msgid_plural "used %1$d of %2$d, usage will reset in %3$d days."
+msgstr[0] "використано %1$d з %2$d, квота буде скинута через %3$d день."
+msgstr[1] "використано %1$d з %2$d, квота буде скинута через %3$d дні."
+msgstr[2] "використано %1$d з %2$d, квота буде скинута через %3$d днів."
+
+#: common.php:9772
+msgid "Cloudinary image"
+msgstr "Зображення Cloudinary"
+
+#: common.php:9798
+msgid "Could not retrieve file path."
+msgstr "Неможливо визначити шлях до файлу."
+
+#. translators: %s: name of a tool like jpegtran
+#: classes/class-ewww-flag.php:781 classes/class-ewww-flag.php:788
+#: classes/class-ewww-flag.php:795 classes/class-ewww-nextcellent.php:307
+#: classes/class-ewww-nextcellent.php:318
+#: classes/class-ewww-nextcellent.php:329 classes/class-ewww-nextgen.php:479
+#: classes/class-ewww-nextgen.php:486 classes/class-ewww-nextgen.php:493
+#: common.php:9829 common.php:9848 common.php:9854 common.php:9873
+#: common.php:9902 unique.php:1828 unique.php:2214 unique.php:2504
+#: unique.php:2508 unique.php:2801 unique.php:2935
+msgid "%s is missing"
+msgstr "%s відсутній"
+
+#: common.php:9839
+msgid "JPG to PNG"
+msgstr "JPG до PNG"
+
+#: common.php:9840
+msgid "WARNING: Removes metadata. Requires GD or ImageMagick. PNG is generally much better than JPG for logos and other images with a limited range of colors."
+msgstr "УВАГА: Видалення мета-даних вимагає GD або ImageMagick. Зображення у форматі PNG (краще, ніж JPG) підходять для лого та зображень з обмеженим набором кольорів."
+
+#: common.php:9864
+msgid "PNG to JPG"
+msgstr "PNG до JPG"
+
+#: common.php:9865
+msgid "WARNING: This is not a lossless conversion and requires GD or ImageMagick. JPG is much better than PNG for photographic use because it compresses the image and discards data. Transparent images will only be converted if a background color has been set."
+msgstr "УВАГА: Це не стиснення без втрат і вимагає GD або ImageMagick. Зображення у форматі JPG (краще, ніж PNG) підходять для фотографій, так як в цьому режимі стискаються дані і видаляються непотрібні. Прозорі зображення конвертуються якщо заданий фон."
+
+#: common.php:9883
+msgid "GIF to PNG"
+msgstr "GIF до PNG"
+
+#: common.php:9884
+msgid "PNG is generally better than GIF, but does not support animation. Animated images will not be converted."
+msgstr "Формат PNG в цілому краще ніж GIF, але не підтримує анімацію. Анімовані зображення не будуть конвертовані."
+
+#: classes/class-ewww-flag.php:800 classes/class-ewww-nextcellent.php:337
+#: classes/class-ewww-nextgen.php:497 common.php:9924 unique.php:2052
+#: unique.php:3007
+msgid "Unsupported file type"
+msgstr "Непідтримуваний тип файлу"
+
+#: classes/class-ewww-flag.php:815 classes/class-ewww-nextcellent.php:361
+#: classes/class-ewww-nextgen.php:581 common.php:9980 common.php:10074
+msgid "Re-optimize"
+msgstr "Оптимізувати повторно"
+
+#: aux-optimize.php:213 aux-optimize.php:266 classes/class-ewww-flag.php:822
+#: classes/class-ewww-nextcellent.php:368 classes/class-ewww-nextgen.php:588
+#: common.php:9991 common.php:10099 common.php:10107
+msgid "Restore original"
+msgstr "Відновити оригінал"
+
+#: classes/class-ewww-flag.php:835 classes/class-ewww-nextcellent.php:381
+#: classes/class-ewww-nextgen.php:596 common.php:10018 common.php:10153
+msgid "Optimize now!"
+msgstr "Оптимізувати!"
+
+#: common.php:11177
+msgid "Insertion successful"
+msgstr "Додавання успішне"
+
+#: common.php:11187
+msgid "Insertion failed"
+msgstr "Помилка при додаванні"
+
+#. translators: 1: An error message 2: The folder where pngout should be
+#. installed
+#: common.php:2055
+msgid "Pngout was not installed: %1$s. Make sure this folder is writable: %2$s"
+msgstr "Утиліта PNGOUT не встановлена: %1$s. Переконайтеся, що директорія доступна для запису: %2$s"
+
+#. translators: s: Installation Instructions (link)
+#. translators: %s: Installation Instructions
+#: common.php:11958 common.php:11974 unique.php:419 unique.php:430
+#: unique.php:845
+msgid "Installation Instructions"
+msgstr "Інструкції, щодо встановлення"
+
+#: common.php:12753
+msgid "Media Library"
+msgstr "Бібліотека Зображень "
+
+#: common.php:13006
+msgid "Verified,"
+msgstr "Перевірено, "
+
+#: common.php:12533 unique.php:806 unique.php:821
+msgid "automatically"
+msgstr "автоматично"
+
+#: common.php:12533 unique.php:807 unique.php:822
+msgid "manually"
+msgstr "власноруч"
+
+#: common.php:12052 common.php:13853
+msgid "Disabled"
+msgstr "Вимкнений"
+
+#: common.php:12786
+msgid "Enabled"
+msgstr "Увімкнений"
+
+#: common.php:14284
+msgid "Debugging"
+msgstr "Режим налагодження"
+
+#: common.php:14288
+msgid "Use this to provide information for support purposes, or if you feel comfortable digging around in the code to fix a problem you are experiencing."
+msgstr "Використовуйте режим налагодження, щоб надати необхідну інформацію при зверненні до служби підтримки, чи для самостійного вирішення проблем з кодом плагіну."
+
+#: common.php:14197 common.php:14208
+msgid "WARNING:"
+msgstr "УВАГА:"
+
+#: common.php:13702
+msgid "When enabled, uploads to the Media Library will be transferred to Cloudinary after optimization. Cloudinary generates resizes, so only the full-size image is uploaded."
+msgstr "Коли опція увімкнена зображення, що завантажуються, будуть переноситися в Cloudinary після оптимізації. Cloudinary створює мініатюри самостійно, завантажуються тільки повнорозмірні файли."
+
+#: common.php:13886
+msgid "Scheduled Optimization"
+msgstr "Оптимізація за розкладом"
+
+#: common.php:13891
+msgid "This will enable scheduled optimization of unoptimized images for your theme, buddypress, and any additional folders you have configured below. Runs hourly: wp_cron only runs when your site is visited, so it may be even longer between optimizations."
+msgstr "Увімкніть оптимізацію за розкладом для нових зображень, тем оформлення, BuddyPress і зображень в заданих папках. Щогодини: wp_cron запускається тільки коли сайт відвідують користувачі (оптимізація може запускатися і рідше)."
+
+#: common.php:13926
+msgid "Folders to Optimize"
+msgstr "Папки для оптимізації"
+
+#. translators: %s: the folder where WordPress is installed
+#: common.php:13878
+msgid "One path per line, must be within %s. Use full paths, not relative paths."
+msgstr "Один адресу в рядку, повинен бути в межах %s. Використовуйте повний, а не відносний шлях."
+
+#: common.php:13012 common.php:13166
+msgid "Not Verified"
+msgstr "Не перевірено"
+
+#: common.php:13698
+msgid "Automatic Cloudinary Upload"
+msgstr "Автоматичне завантаження до Cloudinary"
+
+#: aux-optimize.php:398 classes/class-eio-backup.php:414
+#: classes/class-ewww-flag.php:420 classes/class-ewww-flag.php:423
+#: classes/class-ewww-flag.php:489 classes/class-ewww-flag.php:492
+#: classes/class-ewww-nextcellent.php:155
+#: classes/class-ewww-nextcellent.php:158
+#: classes/class-ewww-nextcellent.php:198
+#: classes/class-ewww-nextcellent.php:201 classes/class-ewww-nextgen.php:256
+#: classes/class-ewww-nextgen.php:259 classes/class-ewww-nextgen.php:326
+#: classes/class-ewww-nextgen.php:329 common.php:4290 common.php:4293
+#: common.php:4477
+msgid "You do not have permission to optimize images."
+msgstr "Ви не маєте повноважень, для оптимізації зображень."
+
+#: common.php:11992 common.php:13234
+msgid "Remove Metadata"
+msgstr "Видалити метадані"
+
+#: common.php:13818
+msgid "Default"
+msgstr "За замовчуванням"
+
+#. translators: %s: number of images
+#: bulk.php:46
+msgid "The plugin keeps track of already optimized images to prevent re-optimization. There are %s images that have been optimized so far."
+msgstr "Плагін відстежує вже оптимізовані зображення, щоб запобігти повторній оптимізації. Наразі оптимізовано %s зображень."

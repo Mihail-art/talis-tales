@@ -1,0 +1,1855 @@
+# Translation of Plugins - Schema - Development (trunk) in Ukrainian
+# This file is distributed under the same license as the Plugins - Schema - Development (trunk) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2022-08-31 13:04:23+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n % 10 == 1 && n % 100 != 11) ? 0 : ((n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14)) ? 1 : 2);\n"
+"X-Generator: GlotPress/4.0.0-alpha.1\n"
+"Language: uk_UA\n"
+"Project-Id-Version: Plugins - Schema - Development (trunk)\n"
+
+#: includes/admin/class-menu.php:90 includes/admin/extensions.php:31
+msgid "Premium"
+msgstr "Преміум"
+
+#: includes/admin/class-setup-wizard.php:319
+msgid "Thank you for choosing Schema to power your website! This quick setup wizard will help you configure the basic settings. <strong>It’s completely optional and shouldn’t take longer than two minutes.</strong>"
+msgstr "Дякуємо, що вибрали Schema для роботи свого веб-сайту! Цей майстер швидкого налаштування допоможе вам налаштувати основні параметри. <strong>Це абсолютно необов’язково й не займає більше двох хвилин.</strong>"
+
+#: includes/admin/class-setup-wizard.php:320
+msgid "No time right now? If you don’t want to go through the wizard, you can skip and return to the WordPress dashboard. Come back anytime if you change your mind!"
+msgstr "Зараз немає часу? Якщо ви не хочете проходити через майстер, ви можете пропустити це та повернутися до інформаційної панелі WordPress. Повертайтеся будь-коли, якщо передумаєте!"
+
+#: includes/admin/class-setup-wizard.php:322
+msgid "Let's Go!"
+msgstr "Вперед!"
+
+#: includes/admin/class-setup-wizard.php:323
+msgid "Not right now"
+msgstr "Не зараз"
+
+#: includes/admin/class-setup-wizard.php:335
+msgid "What is your site about?"
+msgstr "Про що ваш сайт?"
+
+#: includes/admin/class-setup-wizard.php:337
+msgid "This information can help us to prioritize future additions to our plugin for specific types of sites"
+msgstr "Ця інформація може допомогти нам визначити пріоритетність майбутніх доповнень до нашого плагіна для певних типів сайтів"
+
+#: includes/admin/class-setup-wizard.php:370
+#: includes/admin/class-setup-wizard.php:433
+#: includes/admin/class-setup-wizard.php:577
+#: includes/admin/class-setup-wizard.php:677
+msgid "Continue"
+msgstr "Продовжити"
+
+#: includes/admin/class-setup-wizard.php:371
+#: includes/admin/class-setup-wizard.php:434
+#: includes/admin/class-setup-wizard.php:578
+#: includes/admin/class-setup-wizard.php:678
+msgid "Skip this step"
+msgstr "Пропустити цей крок"
+
+#: includes/admin/class-setup-wizard.php:385
+msgid "Does your site represent a Person or Organization?"
+msgstr "Чи представляє ваш сайт особу чи організацію?"
+
+#: includes/admin/class-setup-wizard.php:387
+#: includes/admin/settings/register-settings.php:284
+msgid "This information will be used in Google's Knowledge Graph Card, the big block of information you see on the right side of the search results."
+msgstr "Ця інформація використовуватиметься в картці Мережі знань Google, великому блоці інформації, який ви бачите праворуч від результатів пошуку."
+
+#: includes/admin/class-setup-wizard.php:392
+#: includes/admin/settings/register-settings.php:290
+msgid "This Website Represent"
+msgstr "Представник цього веб-сайту"
+
+#: includes/admin/settings/register-settings.php:246
+msgid "Select Site Type"
+msgstr "Оберіть тип запису"
+
+#: includes/admin/settings/register-settings.php:313
+msgid "Website URL"
+msgstr "URL веб-сайту"
+
+#: includes/admin/class-setup-wizard.php:519
+msgid "Linkedin"
+msgstr "Linkedin"
+
+#: includes/admin/class-setup-wizard.php:590
+msgid "Mark Up Your Content"
+msgstr "Позначте свій вміст"
+
+#: includes/admin/class-setup-wizard.php:592
+msgid "Automatically, add additional schema.org markups to your website content."
+msgstr "Автоматично додайте додаткові розмітки schema.org до вмісту вашого веб-сайту."
+
+#: includes/admin/class-setup-wizard.php:690
+msgid "You've done it!"
+msgstr "Ви зробили це!"
+
+#: includes/admin/class-setup-wizard.php:692
+msgid "Schema will now take care of all the needed technical optimization of your site."
+msgstr "Тепер Schema подбає про всю необхідну технічну оптимізацію вашого сайту."
+
+#: includes/admin/class-setup-wizard.php:694
+msgid "You can change settings from"
+msgstr "Ви можете змінити налаштування для"
+
+#: includes/admin/class-setup-wizard.php:694
+msgid "here"
+msgstr "тут"
+
+#: includes/admin/class-setup-wizard.php:698
+msgid "Next Step"
+msgstr "Наступний крок"
+
+#: includes/admin/class-setup-wizard.php:700
+msgid "Configure Your Schema Types!"
+msgstr "Налаштуйте типи ваших схем!"
+
+#: includes/admin/class-setup-wizard.php:705
+msgid "Learn More"
+msgstr "Дізнатись більше"
+
+#: includes/admin/class-setup-wizard.php:844
+msgid "Select Image"
+msgstr "Обрати зображення"
+
+#: includes/admin/class-welcome.php:198
+msgid "First-time Schema configuration!"
+msgstr "Перша конфігурація схеми!"
+
+#: includes/integrations/yoast-seo.php:77
+msgid "Disable Duplicate Features that Yoast SEO Offers?"
+msgstr "Вимкнути повторювані функції, які пропонує Yoast SEO?"
+
+#: includes/integrations/yoast-seo.php:78
+msgid "Yes"
+msgstr "Так"
+
+#: includes/admin/class-setup-wizard.php:383
+#: includes/admin/settings/register-settings.php:283
+msgid "Person or Organization"
+msgstr "Особа чи організація"
+
+#: includes/admin/class-setup-wizard.php:131
+#: includes/admin/class-setup-wizard.php:333
+#: includes/admin/class-setup-wizard.php:345
+#: includes/admin/settings/register-settings.php:242
+msgid "Site Type"
+msgstr "Тип сайту"
+
+#: includes/admin/class-setup-wizard.php:146
+#: includes/admin/settings/register-settings.php:766
+msgid "Schemas"
+msgstr "Schemas"
+
+#: includes/admin/class-setup-wizard.php:151
+msgid "Ready!"
+msgstr "Готово!"
+
+#: includes/admin/class-setup-wizard.php:188
+msgid "Schema &rsaquo; Setup Wizard"
+msgstr "Schema та майстер налаштувань"
+
+#: includes/admin/class-setup-wizard.php:255
+msgid "Return to the WordPress Dashboard"
+msgstr "Повернутися до панелі інструментів WordPress"
+
+#: includes/admin/class-setup-wizard.php:53
+msgctxt "enhanced select"
+msgid "No matches found"
+msgstr "Співпадінь не знайдено"
+
+#: includes/admin/class-welcome.php:228
+msgid "for Web Page Header"
+msgstr "для заголовка веб-сторінки"
+
+#: includes/admin/class-welcome.php:232
+msgid "WPFooter"
+msgstr "WPFooter"
+
+#: includes/admin/class-welcome.php:232
+msgid "for Web Page Footer"
+msgstr "для футера веб-сторінки"
+
+#: includes/admin/class-welcome.php:262
+msgid "Maybe coming soon!"
+msgstr "Можливо скоро!"
+
+#: includes/admin/class-welcome.php:228
+msgid "WPHeader"
+msgstr "WPHeader"
+
+#: includes/admin/extensions.php:56
+msgid "Our official free extensions are available to all license holders!"
+msgstr "Наші офіційні безкоштовні розширення доступні всім власникам ліцензій!"
+
+#: includes/admin/extensions.php:54
+msgid "If you have a Personal or Plus license, you can easily upgrade from your account page to <a href=\"%s\">get access to all of these extensions</a>!"
+msgstr "Якщо у вас є ліцензія на Personal чи  Plus, ви можете легко оновити сторінку зі свого акаунта, щоб <a href=\"%s\"> отримати доступ до всіх цих розширень </a>!"
+
+#: includes/admin/extensions.php:53
+msgid "Premium Extensions are only available with a Professional or Ultimate license. If you already have one of these licenses, simply <a href=\"%s\">log in to your account</a> to download any of these extensions."
+msgstr "Pro Extensions доступні лише з ліцензією Professional або Ultimate. Якщо у вас вже є одна з цих ліцензій, просто <a href=\"%s\"> увійдіть у свій акаунт </a>, щоб завантажити будь-яке з цих розширень."
+
+#: includes/admin/extensions.php:46
+msgid "These extensions <em><strong>add functionality</strong></em> to your Schema-powered site."
+msgstr "Ці розширення <em><strong> додають функціональність </strong></em> вашому Schema-налаштованому сайту."
+
+#: includes/admin/extensions.php:43 includes/admin/extensions.php:61
+msgid "Browse all extensions"
+msgstr "Перегляньте всі розширення"
+
+#: includes/admin/extensions.php:124
+msgid "Get this Extension"
+msgstr "Отримати це розширення"
+
+#: includes/admin/extensions.php:142
+msgid "There was an error retrieving the extensions list from the server. Please try again later."
+msgstr "Виникла помилка під час отримання списку розширень із сервера. Будь-ласка спробуйте пізніше."
+
+#: includes/admin/extensions.php:32
+msgid "Official Free"
+msgstr "Офіційно Безкоштовний"
+
+#: includes/admin/extensions.php:41
+msgid "Extensions for Schema"
+msgstr "Розширення для Schema"
+
+#: includes/json/web-page-element.php:75
+msgid "Page not found"
+msgstr "Сторінку не знайдено"
+
+#: includes/json/web-page-element.php:76
+msgid "It looks like nothing was found at this location!"
+msgstr "Схоже, у цьому місці нічого не знайдено!"
+
+#: includes/json/web-page-element.php:128
+msgid "Search Results for &#8220;%s&#8221;"
+msgstr "Результати пошуку для &#8220;%s&#8221;"
+
+#: includes/admin/settings/register-settings.php:441
+msgid "Recommended. The URL of contact page."
+msgstr "Рекомендовано. URL сторінки контактів."
+
+#: includes/admin/class-setup-wizard.php:631
+#: includes/admin/class-setup-wizard.php:634
+#: includes/admin/settings/register-settings.php:494
+msgid "WPHeader and WPFooter"
+msgstr "WPHeader та WPFooter"
+
+#: includes/admin/class-setup-wizard.php:635
+#: includes/admin/class-setup-wizard.php:644
+#: includes/admin/class-setup-wizard.php:653
+#: includes/admin/class-setup-wizard.php:662
+#: includes/admin/class-setup-wizard.php:671
+#: includes/admin/settings/register-settings.php:495
+#: includes/admin/settings/register-settings.php:501
+#: includes/admin/settings/register-settings.php:509
+#: includes/admin/settings/register-settings.php:533
+#: includes/admin/settings/register-settings.php:541
+msgid "enable?"
+msgstr "увімкнути?"
+
+#: includes/admin/class-setup-wizard.php:649
+#: includes/admin/class-setup-wizard.php:652
+#: includes/admin/settings/register-settings.php:500
+msgid "Comments"
+msgstr "Коментарі"
+
+#: includes/admin/class-setup-wizard.php:658
+#: includes/admin/class-setup-wizard.php:661
+#: includes/admin/settings/register-settings.php:532
+msgid "VideoObject"
+msgstr "VideoObject"
+
+#: includes/admin/class-setup-wizard.php:667
+#: includes/admin/class-setup-wizard.php:670
+#: includes/admin/settings/register-settings.php:540
+msgid "AudioObject"
+msgstr "AudioObject"
+
+#: includes/admin/settings/register-settings.php:440
+msgid "URL"
+msgstr "URL-адреса"
+
+#: includes/admin/class-setup-wizard.php:640
+#: includes/admin/class-setup-wizard.php:643
+#: includes/admin/settings/register-settings.php:508
+#: includes/admin/settings/register-settings.php:825
+msgid "Breadcrumbs"
+msgstr "Навігаційні стежки"
+
+#: includes/admin/class-setup-wizard.php:528
+#: includes/admin/class-setup-wizard.php:531
+#: includes/admin/settings/register-settings.php:388
+msgid "Myspace"
+msgstr "Myspace"
+
+#: includes/admin/class-setup-wizard.php:418
+msgid "Organization Logo"
+msgstr "Логотип організації"
+
+#: includes/admin/class-welcome.php:244
+msgid "for Tags"
+msgstr "для тегів"
+
+#: includes/json/tag.php:84
+msgid " Tag"
+msgstr "Тег"
+
+#: includes/admin/settings/contextual-help.php:39
+msgid "This screen provides the most basic settings for configuring Schema plugin on your site. You can set Schema for About and Contact pages, and turn automatic <em>Feature image</em> on and off...etc"
+msgstr "Цей екран містить основні налаштування для плагіна Schema на вашому сайті. Ви можете встановити Schema для сторінок «Про нас» та «Контакти» і включити автоматичне <em> зображення функції </em> вмикання і вимкнення ... і т.д."
+
+#: includes/admin/class-welcome.php:236
+msgid "BreadcrumbList"
+msgstr "Список навігаційних стежок"
+
+#: includes/admin/class-welcome.php:236
+msgid "for Breadcrumbs"
+msgstr "для навігаційних стежок"
+
+#: includes/misc-functions.php:708
+msgid "Croatia kuna"
+msgstr "Хорватська куна"
+
+#: includes/misc-functions.php:710
+msgid "Icelandic krona"
+msgstr "Ісландська крона"
+
+#: includes/misc-functions.php:730
+msgid "South African rand"
+msgstr "Південноафриканський ранд"
+
+#: includes/admin/post-type/schema-columns.php:46
+#: includes/admin/post-type/schema-columns.php:58
+msgid "-"
+msgstr "-"
+
+#: includes/admin/post-type/schema-columns.php:39
+msgid "Post Type"
+msgstr "Тип Запису"
+
+#: includes/admin/post-type/schema-columns.php:34
+msgid "Not set!"
+msgstr "Не встановлено!"
+
+#: includes/admin/meta.php:36
+msgid "Select Schema type which describes your content best"
+msgstr "Виберіть тип Schema, який найкраще описує ваш вміст"
+
+#: includes/admin/meta.php:35
+msgid "Schema Markup Type"
+msgstr "Тип розмітки Schema"
+
+#: includes/admin/class-welcome.php:274
+msgid "Now Schema plugin plays nicely with Yoast SEO plugin, you can have both plugins active with no conflicts."
+msgstr "Тепер плагін Schema чудово сумісний з плагіном Yoast SEO, ви можете використовувати обидва плагіни без конфліктів."
+
+#: includes/admin/class-setup-wizard.php:395
+msgid "Organization or Person?"
+msgstr "Організація чи Персона?"
+
+#: includes/admin/class-welcome.php:201
+msgid "Plugin Settings"
+msgstr "Налаштування плагіну"
+
+#: includes/admin/post-type/schema-post-type.php:29
+msgctxt "schema"
+msgid "Add New"
+msgstr "Додати Нову"
+
+#: includes/admin/meta-tax.php:44
+msgid "sameAs "
+msgstr "sameAs "
+
+#: includes/extensions/sameAs.php:41
+msgid "Enter sameAs URLs, one per line."
+msgstr "Введіть sameAs URLs, по одному на рядок."
+
+#: includes/extensions/sameAs.php:39
+msgid "URLs"
+msgstr "Посилання"
+
+#: includes/json/category.php:108
+msgid " Category"
+msgstr "Категорія"
+
+#: includes/admin/meta-tax.php:44 includes/extensions/sameAs.php:40
+msgid "URL of a reference Web page that unambiguously indicates the item's identity. E.g. the URL of the item's Wikipedia page, Freebase page, or official website."
+msgstr "URL-адреса еталонної веб-сторінки, яка однозначно вказує на ідентифікацію товару. Наприклад, URL-адреса сторінки Вікіпедії статті, сторінка Freebase або офіційний веб-сайт."
+
+#: includes/admin/meta-tax/class-usage-demo.php:83
+msgid "This is a Repeater Block"
+msgstr "Це блок повторювача"
+
+#: includes/admin/meta-tax/class-usage-demo.php:67
+msgid "My Posts "
+msgstr "Мої Записи"
+
+#: includes/admin/meta-tax/class-usage-demo.php:65
+msgid "My Taxonomy "
+msgstr "Мої Таксономії"
+
+#: includes/admin/meta-tax/class-usage-demo.php:63
+msgid "My wysiwyg Editor "
+msgstr "Мій wysiwyg Редактор"
+
+#: includes/admin/meta-tax/class-meta-tax.php:392
+msgid "Add"
+msgstr "Додати"
+
+#: includes/admin/meta-tax/class-usage-demo.php:43
+#: includes/admin/meta-tax/class-usage-demo.php:74
+msgid "My Text "
+msgstr "Мій Текст"
+
+#: includes/admin/meta-tax/class-usage-demo.php:49
+msgid "My select "
+msgstr "Мій вибір"
+
+#: includes/admin/class-menu.php:79 includes/admin/class-menu.php:80
+msgid "About"
+msgstr "Про Нас"
+
+#: includes/admin/meta-tax/class-usage-demo.php:45
+#: includes/admin/meta-tax/class-usage-demo.php:75
+msgid "My Textarea "
+msgstr "Мое місце введення тексту"
+
+#: includes/admin/meta-tax/class-usage-demo.php:59
+#: includes/admin/meta-tax/class-usage-demo.php:77
+msgid "My Image "
+msgstr "Моє Зображення"
+
+#: includes/admin/meta-tax/class-usage-demo.php:61
+msgid "My File "
+msgstr "Мій Файл"
+
+#: includes/admin/meta-tax/class-usage-demo.php:57
+msgid "My Color "
+msgstr "Мій Колір"
+
+#: includes/admin/meta-tax/class-usage-demo.php:55
+msgid "My Time "
+msgstr "Мій Час"
+
+#: includes/admin/meta-tax/class-usage-demo.php:53
+msgid "My Date "
+msgstr "Моя Дата"
+
+#: includes/admin/meta-tax/class-usage-demo.php:47
+#: includes/admin/meta-tax/class-usage-demo.php:76
+msgid "My Checkbox "
+msgstr "Мій Прапорець"
+
+#: includes/extensions/sameAs.php:74
+msgid "sameAs"
+msgstr "такий же, як"
+
+#: includes/admin/meta-tax/class-usage-demo.php:51
+msgid "My Radio Filed"
+msgstr "Мій перемикач"
+
+#: includes/admin/meta-tax/class-meta-tax.php:727
+msgid "Upload Image"
+msgstr "Завантажити зображення"
+
+#: includes/admin/meta-tax/class-meta-tax.php:725
+msgid "Remove Image"
+msgstr "Видалити зображення"
+
+#: includes/extensions/video-object.php:95
+msgid "You have enabled VideoObject, if you see an error in the <a target=\"_blank\" href=\"https://search.google.com/structured-data/testing-tool\">testing tool</a>, use the fields below to fill the missing fields, correct markup errors, and add additional details about the video embedded in your content editor."
+msgstr "Ви ввімкнули VideoObject, якщо ви бачите помилку в <a target=\"_blank\" href=\"https://search.google.com/structured-data/testing-tool\"> інструменті тестування </a>, використовуйте поля нижче, щоб заповнити відсутні поля, виправити помилки розмітки та додавати додаткові відомості про відео, вбудоване у ваш редактор вмісту."
+
+#: includes/extensions/video-object.php:37
+msgid "Select video markup type."
+msgstr "Виберіть тип розмітки відео."
+
+#: includes/admin/class-welcome.php:304
+msgid "Schema allow you to enable VideoObject markup automatically whenever oEmbed is called on your page."
+msgstr "Схема дозволяє автоматично включати розмітку VideoObject, коли oEmbed викликається на вашій сторінці."
+
+#: includes/admin/class-welcome.php:303
+msgid "Automatically add VideoObject to oEmbed"
+msgstr "Автоматично додавати VideoObject до oEmbed"
+
+#: includes/extensions/video-object.php:122
+msgid "Video short description."
+msgstr "Короткий опис відео."
+
+#: includes/extensions/video-object.php:115
+msgid "Video duration, example: if duration is 1 Hour 35 MIN, use: PT1H35M"
+msgstr "Тривалість відео, наприклад: якщо тривалість становить 1 годину 35 мін, використовуйте: PT1H35M"
+
+#: includes/extensions/video-object.php:51
+msgid "Multiple videos"
+msgstr "Кілька відео"
+
+#: includes/extensions/video-object.php:36
+msgid "Video Markups"
+msgstr "Маркери відео"
+
+#: includes/extensions/audio-object.php:122
+msgid "Audio short description."
+msgstr "Короткий опис для Аудіо."
+
+#: includes/extensions/audio-object.php:115
+msgid "Audio duration, example: if duration is 1 Hour 35 MIN, use: PT1H35M"
+msgstr "Тривалість звуку, наприклад: якщо тривалість становить 1 годину 35 хв., використовуйте: PT1H35M"
+
+#: includes/extensions/audio-object.php:114
+#: includes/extensions/video-object.php:114
+msgid "Duration"
+msgstr "Тривалість"
+
+#: includes/extensions/audio-object.php:108
+msgid "Audio upload date in ISO 8601 format YYYY-MM-DD example: 2016-06-23"
+msgstr "Дата завантаження звуку в форматі ISO 8601: РРРР-ММ-ДД: 2016-06-23"
+
+#: includes/extensions/video-object.php:108
+msgid "Video upload date in ISO 8601 format YYYY-MM-DD example: 2016-06-23"
+msgstr "Дата завантаження відео в форматі ISO 8601: РРРР-ММ-ДД: 2016-06-23"
+
+#: includes/extensions/audio-object.php:101
+msgid "Audio title"
+msgstr "Заголовок Аудіо"
+
+#: includes/extensions/audio-object.php:107
+#: includes/extensions/video-object.php:107
+msgid "Upload Date"
+msgstr "Дата завантаження"
+
+#: includes/extensions/video-object.php:38
+msgid "Note: You can enable markups to multiple videos on the same page. However, this may slow down your site, make sure your site is hosted on a reliable web host and cache your site pages by a good caching plugin. (Recommended setting: Single Video)"
+msgstr "Примітка. Ви можете ввімкнути мітки для кількох відео на тій самій сторінці. Проте це може уповільнити ваш сайт, переконайтеся, що ваш сайт розміщений на надійному веб-вузлі та ввімкнене кешування на сторінках вашого сайту за допомогою хорошого плагіна кешування. (Рекомендований параметр: Окреме Відео)"
+
+#: includes/extensions/video-object.php:47
+msgid "Single video"
+msgstr "Окреме відео"
+
+#: includes/extensions/audio-object.php:47
+msgid "Single audio"
+msgstr "Окреме аудіо"
+
+#: includes/extensions/audio-object.php:38
+msgid "Note: You can enable markups to multiple audios on the same page. However, this may slow down your site, make sure your site is hosted on a reliable web host and cache your site pages by a good caching plugin. (Recommended setting: Single Audio)"
+msgstr "Примітка. Ви можете вмикати позначки для декількох аудіофайлів на тій же сторінці. Проте це може уповільнити ваш сайт, переконайтеся, що ваш сайт розміщений на надійному веб-вузлі та ввімкнене кешування на сторінках вашого сайту за допомогою хорошого плагіна кешування. (Рекомендований параметр: Окреме Аудіо)"
+
+#: includes/admin/class-welcome.php:309
+msgid "Supported oEmbed audios: SoundCloud, and Mixcloud."
+msgstr "Підтримуються oEmbed аудіо: SoundCloud та Mixcloud."
+
+#: includes/extensions/audio-object.php:36
+msgid "Audio Markups"
+msgstr "Аудіо маркери"
+
+#: includes/extensions/audio-object.php:51
+msgid "Multiple audios"
+msgstr "Кілька аудіо"
+
+#: includes/extensions/audio-object.php:43
+#: includes/extensions/video-object.php:43
+msgid "None"
+msgstr "Немає"
+
+#: includes/admin/meta/class-meta.php:64
+#: includes/admin/settings/contextual-help.php:62
+#: includes/admin/settings/register-settings.php:775
+msgid "Advanced"
+msgstr "Додатково"
+
+#: includes/admin/settings/contextual-help.php:29
+msgid "<a href=\"%s\">Post an issue</a> on <a href=\"%s\">GitHub</a>. View <a href=\"%s\">extensions</a>"
+msgstr "<a href=\"%s\"> Опублікувати проблему </a> на <a href=\"%s\"> GitHub </a>. Перегляньте <a href=\"%s\"> розширення </a>"
+
+#: includes/admin/class-capabilities.php:36
+msgid "Manage Schema Options"
+msgstr "Керування параметрами Schema"
+
+#: includes/admin/updater/class-updater.php:238
+msgid "There is a new version of %1$s available. %2$sView version %3$s details%4$s or %5$supdate now%6$s."
+msgstr "Доступна нова версія %1$s. %2$sПереглянути версію %3$s деталі%4$s, або %5$supdate зараз%6$s."
+
+#: includes/admin/updater/class-updater.php:230
+msgid "There is a new version of %1$s available. %2$sView version %3$s details%4$s."
+msgstr "Доступна нова версія %1$s. %2$sВигляд версії %3$s, деталі%4$s."
+
+#: includes/admin/updater/class-updater.php:471
+msgid "You do not have permission to install plugin updates"
+msgstr "Ви не маєте дозволу на встановлення оновлень плагінів"
+
+#: includes/admin/updater/class-license-handler.php:475
+msgid "Enter valid license key for automatic updates."
+msgstr "Введіть дійсний ліцензійний ключ для автоматичних оновлень."
+
+#: includes/admin/updater/class-license-handler.php:436
+msgid "You have invalid or expired license keys for Schema. Please go to the <a href=\"%s\">Licenses page</a> to correct this issue."
+msgstr "У вас є недійсні ключі для Schema, або закінчився термін дії ліцензії. Перейдіть на сторінку <a href=\"%s\"> Ліцензії </a>, щоб виправити цю проблему."
+
+#: includes/admin/updater/class-license-handler.php:319
+msgid "Nonce verification failed"
+msgstr "Невдала перевірка"
+
+#: includes/admin/updater/class-license-handler.php:204
+msgid "Enter your extension license keys here to receive updates for purchased extensions. If your license key has expired, please <a href=\"%s\" target=\"_blank\">renew your license</a>."
+msgstr "Введіть свої ліцензійні ключі тут, щоб отримувати оновлення для придбаних розширень. Якщо термін дії Вашого ліцензійного ключа закінчився, <a href=\"%s\" target=\"_blank\"> поновіть свою ліцензію </a>."
+
+#: includes/admin/updater/class-license-handler.php:168
+msgid "%1$s"
+msgstr "%1$s"
+
+#: includes/admin/settings/register-settings.php:1589
+msgid "Deactivate License"
+msgstr "Деактивувати ліцензію"
+
+#: includes/admin/settings/register-settings.php:1578
+msgid "To receive updates, please enter your valid %s license key."
+msgstr "Щоб отримувати оновлення, введіть дійсний ліцензійний ключ %s."
+
+#: includes/admin/settings/register-settings.php:1560
+msgid "Your license key expires on %s."
+msgstr "Ваш ліцензійний ключ закінчується до %s."
+
+#: includes/admin/settings/register-settings.php:1550
+msgid "Your license key expires soon! It expires on %s. <a href=\"%s\" target=\"_blank\">Renew your license key</a>."
+msgstr "Ваш ліцензійний ключ закінчується скоро! Термін дії закінчується до %s. <a href=\"%s\" target=\"_blank\"> Оновіть ліцензійний ключ </a>."
+
+#: includes/admin/settings/register-settings.php:1543
+msgid "License key never expires."
+msgstr "Ліцензійний ключ ніколи не закінчиться."
+
+#: includes/admin/settings/register-settings.php:1517
+msgid "Your license key has reached its activation limit. <a href=\"%s\">View possible upgrades</a> now."
+msgstr "Ваш ліцензійний ключ досяг межі активації. <a href=\"%s\"> Переглянути доступні версії </a> зараз."
+
+#: includes/admin/settings/register-settings.php:1508
+msgid "This appears to be an invalid license key for %s."
+msgstr "Це, як видається, недійсний ліцензійний ключ для %s."
+
+#: includes/admin/settings/register-settings.php:1496
+msgid "Your %s is not active for this URL. Please <a href=\"%s\" target=\"_blank\">visit your account page</a> to manage your license key URLs."
+msgstr "Ваш %s не активний для цієї URL-адреси. <a href=\"%s\" target=\"_blank\"> перейдіть на сторінку свого облікового запису </a>, щоб керувати URL-адресами ліцензійного ключа."
+
+#: includes/admin/settings/register-settings.php:1483
+msgid "Invalid license. Please <a href=\"%s\" target=\"_blank\">visit your account page</a> and verify it."
+msgstr "Недійсна ліцензія <a href=\"%s\" target=\"_blank\"> Перейдіть на сторінку свого облікового запису </a> та підтвердьте його."
+
+#: includes/admin/settings/register-settings.php:1471
+msgid "Your license key has been disabled. Please <a href=\"%s\" target=\"_blank\">contact support</a> for more information."
+msgstr "Ваш ліцензійний ключ було вимкнено. Щоб отримати додаткову інформацію, <a href=\"%s\" target=\"_blank\"> зверніться до служби підтримки </a>."
+
+#: includes/admin/settings/register-settings.php:1458
+msgid "Your license key expired on %s. Please <a href=\"%s\" target=\"_blank\">renew your license key</a>."
+msgstr "Термін дії вашого ліцензійного ключа закінчився %s. <a href=\"%s\" target=\"_blank\"> Поновіть свій ліцензійний ключ </a>."
+
+#: includes/admin/settings/register-settings.php:1151
+msgid "The callback function used for the %s setting is missing."
+msgstr "Функція зворотного виклику, яка використовується для параметра %s, відсутня."
+
+#: includes/admin/settings/register-settings.php:836
+msgid "Main"
+msgstr "Головний"
+
+#: includes/admin/settings/register-settings.php:772
+msgid "Licenses"
+msgstr "Ліцензії"
+
+#: includes/admin/settings/register-settings.php:433
+msgid "Recommended. An internationalized version of the phone number, starting with the \"+\" symbol and country code (+1 in the US and Canada)."
+msgstr "Вимагається. Міжнародна версія номера телефону, починаючи з символу \"+\" та коду країни (+1 в США та Канаді)."
+
+#: includes/admin/class-setup-wizard.php:617
+#: includes/admin/class-setup-wizard.php:622
+#: includes/admin/settings/register-settings.php:267
+msgid "Publisher Logo"
+msgstr "Лого Видавця"
+
+#: includes/admin/settings/contextual-help.php:65
+msgid "A description of all the options are provided beside their input boxes."
+msgstr "Опис всіх варіантів надається поряд із полями введення."
+
+#: includes/admin/settings/contextual-help.php:64
+msgid "This screen provides advanced options such as deleting plugin data on uninstall."
+msgstr "Цей екран містить інші варіанти, такі як видалення даних плагіна при видаленні."
+
+#: includes/admin/settings/contextual-help.php:57
+msgid "This screen provides access to settings added by most Schema extensions."
+msgstr "Цей екран забезпечує доступ до налаштувань, доданих більшістю розширень Schema."
+
+#: includes/admin/class-menu.php:67 includes/admin/class-menu.php:68
+#: includes/admin/settings/contextual-help.php:56
+#: includes/admin/settings/register-settings.php:769
+msgid "Extensions"
+msgstr "Розширення"
+
+#: includes/admin/settings/contextual-help.php:51
+msgid "This screen provides settings for configuring Search Results. You can set Sitelinks Search Box and Site Name."
+msgstr "Цей екран містить можливості для налаштування результатів пошуку. Ви можете встановити поле пошуку посилань на сайт і назву сайту."
+
+#: includes/admin/settings/contextual-help.php:45
+msgid "This screen provides settings for configuring the Knowledge Graph. You can set Organization Info and Corporate Contacts."
+msgstr "Цей екран містить можливості для налаштування Knowledge Graph. Ви можете встановити інформацію про Організацію та Корпоративні Контакти."
+
+#: includes/admin/settings/contextual-help.php:27
+msgid "Visit the <a href=\"%s\">documentation</a> on the schema.press website."
+msgstr "Відвідайте <a href=\"%s\"> документацію </a> на сайті schema.press."
+
+#: includes/admin/settings/contextual-help.php:26
+msgid "For more information:"
+msgstr "Для отримання додаткової інформації:"
+
+#: includes/admin/class-setup-wizard.php:80 includes/admin/scripts.php:22
+msgid "Use This File"
+msgstr "Використовуйте цей файл"
+
+#: includes/admin/class-setup-wizard.php:81
+#: includes/admin/meta-tax/class-meta-tax.php:379
+#: includes/admin/meta-tax/class-meta-tax.php:426 includes/admin/scripts.php:23
+msgid "Remove"
+msgstr "Видалити"
+
+#: includes/admin/class-setup-wizard.php:83 includes/admin/scripts.php:25
+msgid "We are sorry but your browser is not compatible with this kind of file upload. Please upgrade your browser."
+msgstr "На жаль, ваш браузер не сумісний із завантаженням такого типу файлів. Будь ласка, оновіть свій браузер."
+
+#: includes/admin/post-type/schema-post-type.php:43
+msgid "Description."
+msgstr "Опис"
+
+#: includes/admin/meta.php:227
+msgid "Description for this field"
+msgstr "Опис для цього поля"
+
+#: includes/admin/meta.php:224
+msgid "Field description"
+msgstr "Поле Опису"
+
+#: includes/admin/meta.php:215
+msgid "Field label"
+msgstr "Мітка Поля"
+
+#: includes/admin/meta.php:214 includes/admin/meta.php:219
+msgid "Label"
+msgstr "Мітка"
+
+#: includes/admin/meta.php:206
+msgid "Checkbox"
+msgstr "Прапорець"
+
+#: includes/admin/meta.php:202
+msgid "Text Area"
+msgstr "Місце для Тексту"
+
+#: includes/admin/meta.php:198
+msgid "Text"
+msgstr "Текст"
+
+#: includes/admin/meta.php:195
+msgid "Select Type"
+msgstr "Оберіть Тип"
+
+#: includes/admin/meta.php:192
+msgid "Select field type"
+msgstr "Оберіть Тип поля"
+
+#: includes/admin/meta.php:180
+msgid "Create Field?"
+msgstr "Створити Поле?"
+
+#: includes/admin/meta.php:179
+msgid "Create custom post meta field?"
+msgstr "Створити мета-поле спеціального Запису?"
+
+#: includes/admin/meta.php:178
+msgid "Create?"
+msgstr "Створити?"
+
+#: includes/admin/meta.php:174
+msgid "Meta Key Name"
+msgstr "Назва мета-ключа"
+
+#: includes/admin/meta.php:170
+msgid "Add post meta key name as source"
+msgstr "Додати назву мета-ключа доставки як джерело"
+
+#: includes/admin/meta.php:169
+msgid "Key"
+msgstr "Ключ"
+
+#: includes/admin/meta.php:150
+msgid "Select Filter"
+msgstr "Оберіть Фільтр"
+
+#: includes/admin/meta.php:146
+msgid "This is the filter name"
+msgstr "Це назва фільтра"
+
+#: includes/admin/meta.php:145
+msgid "Filter"
+msgstr "Фільтр"
+
+#: includes/admin/meta.php:134
+msgid "This feature allow you to override the schema.org markups output generated by the Schema plugin."
+msgstr "Ця функція дозволяє перевизначити вивід позначок schema.org, створений плагіном Schema."
+
+#: includes/admin/meta.php:133
+msgid "This is where you can define a source for schema.org markup fields to override its output. Select a filter name, then define post meta key name to pull data from, or tick the check box to automatically create a new custom post meta field to insert values manually when editing posts."
+msgstr "Тут ви можете визначити джерело для полів розмітки schema.org, щоб перевизначити його вихід. Виберіть ім'я фільтра, потім визначте ім'я метаканалу допису, щоб витягувати дані, або позначте прапорець, щоб автоматично створити нове мета-поле спеціального повідомлення, щоб вставити значення вручну під час редагування повідомлень."
+
+#: includes/admin/meta.php:157
+msgid "Headline"
+msgstr "Заголовок"
+
+#: includes/admin/meta.php:153
+msgid "Author Name"
+msgstr "Ім’я автора"
+
+#: includes/admin/meta.php:268
+msgid "Post Meta"
+msgstr "Мета запису"
+
+#: includes/admin/meta.php:124
+msgid "This field will allow you to override the Schema post meta box title, default: Schema"
+msgstr "Це поле дозволить вам перевизначити заголовок мета-вікна повідомлення  Schema, за умовчанням -  Schema"
+
+#: includes/admin/class-welcome.php:290
+msgid "Is Divi your Theme?"
+msgstr "Чи є ваша тема Divi?"
+
+#: includes/admin/class-welcome.php:291
+msgid "If Divi theme is active, Schema plugin will clear shortcodes to be able to output the content description."
+msgstr "Якщо активована тема Divi, плагін Schema видасть короткі коди, щоб мати можливість виводити опис вмісту."
+
+#: includes/admin/meta.php:49
+msgid "Post meta"
+msgstr "Мета для Запису"
+
+#: includes/admin/meta.php:50
+msgid "Enable custom post meta box"
+msgstr "Увімкнути мета-вікно спеціального Запису"
+
+#: includes/admin/meta.php:51
+msgid "Enable post meta box?"
+msgstr "Увімкнути мета-вікно Запису?"
+
+#: includes/admin/meta.php:123
+msgid "Post meta box title, default: Schema"
+msgstr "Заголовок мета-вікна, за замовчуванням: Schema"
+
+#: includes/admin/meta.php:108
+msgid "Enabled on specific custom post types"
+msgstr "Увімкнено для певних типів спеціальних Записів"
+
+#: includes/admin/meta.php:132 includes/admin/meta/class-meta.php:346
+msgid "Fields"
+msgstr "Поля"
+
+#: includes/admin/meta.php:191
+msgid "Type"
+msgstr "Тип"
+
+#: includes/admin/meta.php:65
+msgid "Article Type"
+msgstr "Тип статті"
+
+#: includes/admin/meta.php:267
+msgid "Post Types"
+msgstr "Типи записів"
+
+#: includes/admin/class-welcome.php:240 includes/admin/class-welcome.php:244
+msgid "CollectionPage"
+msgstr "CollectionPage"
+
+#: includes/admin/class-welcome.php:240
+msgid "for Categories"
+msgstr "для Категорій"
+
+#: includes/admin/meta-exclude.php:69
+msgid "Schema Exclude"
+msgstr "Schema Виключити"
+
+#: includes/admin/class-welcome.php:367
+msgid "Docs are on its way! We will update <a href=\"http://schema.press/\">schema.press</a> site with plugin documentation soon."
+msgstr "Документи знаходяться на своєму шляху! Ми скоро будемо оновлювати сайт <a href=\"http://schema.press/\"> schema.press </a> за допомогою плагіна."
+
+#: includes/admin/class-welcome.php:287
+msgid "The SEO Framework plugin is active?"
+msgstr "Плагін SEO Framework активний?"
+
+#: includes/admin/class-welcome.php:288
+msgid "No problem! The Schema plugin will automatically indicate that and show respect for SEO Framework."
+msgstr "Без проблем! Плагін Schema автоматично вказує на це та покаже повагу до SEO Framework."
+
+#: includes/admin/class-welcome.php:366
+msgid "Documentation"
+msgstr "Документація"
+
+#: includes/admin/meta-exclude.php:36
+msgid "Turn Schema OFF"
+msgstr "ВИКЛ Schema"
+
+#: includes/admin/meta-exclude.php:37
+msgid "Tick this checkbox to turn off Schema output on this entry."
+msgstr "Позначте цей прапорець, щоб вимкнути вивід Schema на цей Запис."
+
+#: includes/integrations/genesis.php:112
+msgid "Search"
+msgstr "Пошук"
+
+#: includes/integrations/genesis.php:110 includes/integrations/genesis.php:129
+msgid "Search this website"
+msgstr "Пошук на сайті"
+
+#: includes/admin/class-welcome.php:283
+msgid "Using Genesis Framework? The Schema plugin will automatically indicate that and correct Genesis Schema output."
+msgstr "Використовуєте Genesis Framework? Плагін Schema автоматично вкаже та поправить виправлення схеми Genesis."
+
+#: includes/admin/class-welcome.php:282
+msgid "Correct Genesis Schema Markup"
+msgstr "Правильна розмітка Schema Genesis"
+
+#: includes/admin/class-welcome.php:280
+msgid "If you are using the WPRichSnippets plugin, Schema will behave!"
+msgstr "Якщо ви використовуєте плагін WPRichSnippets, Schema буде застосовано!"
+
+#: includes/admin/class-welcome.php:279
+msgid "WPRichSnippets plugin"
+msgstr "Плагін WPRichSnippets"
+
+#: includes/admin/class-welcome.php:224
+msgid "for Blog posts list page"
+msgstr "для сторінки списку Записів блогів"
+
+#: includes/admin/class-welcome.php:224
+msgid "Blog"
+msgstr "Блог"
+
+#: includes/admin/class-menu.php:56 includes/admin/class-menu.php:57
+msgid "Types"
+msgstr "Типи"
+
+#: includes/admin/class-feedback.php:245
+msgid "No thanks"
+msgstr "Ні, дякую"
+
+#: includes/admin/class-feedback.php:242
+msgid "Leave Feedback"
+msgstr "Залишити відгук"
+
+#: includes/admin/class-feedback.php:236
+msgid "your feedback"
+msgstr "Ваш відгук"
+
+#: includes/admin/class-feedback.php:236
+msgid "Let us know what you think about the plugin, what is missing, and how we can make it better. Leave us a review with"
+msgstr "Дайте нам знати, що ви думаєте про плагін, про відсутність і про те, як ми можемо зробити це кращим. Залишіть нам відгук"
+
+#: includes/admin/class-feedback.php:234
+msgid "You have been using the %s plugin for %s now!"
+msgstr "Ви використовуєте %s плагін для %s зараз!"
+
+#: includes/admin/class-feedback.php:232
+msgid "How do you like Schema?"
+msgstr "Як вам подобається Schema?"
+
+#: includes/admin/class-feedback.php:88
+msgid "an hour"
+msgstr "годину"
+
+#: includes/admin/class-feedback.php:102
+msgid "%s seconds"
+msgstr "%s секунд"
+
+#: includes/admin/class-feedback.php:94
+msgid "%s minutes"
+msgstr "%s хвилин"
+
+#: includes/admin/class-feedback.php:70
+msgid "%s weeks"
+msgstr "%s тижнів"
+
+#: includes/admin/admin-bar-menu.php:50
+msgid "_blank"
+msgstr "_blank"
+
+#: includes/admin/class-feedback.php:62
+msgid "%s years"
+msgstr "%s років"
+
+#: includes/admin/class-feedback.php:64
+msgid "a year"
+msgstr "рік"
+
+#: includes/admin/class-feedback.php:72
+msgid "a week"
+msgstr "тиждень"
+
+#: includes/admin/class-feedback.php:78
+msgid "%s days"
+msgstr "%s днів"
+
+#: includes/admin/class-feedback.php:80
+msgid "a day"
+msgstr "день"
+
+#: includes/admin/class-feedback.php:86
+msgid "%s hours"
+msgstr "%s годин"
+
+#: includes/admin/class-feedback.php:96
+msgid "a minute"
+msgstr "хвилина"
+
+#: includes/admin/class-feedback.php:104
+msgid "a second"
+msgstr "секунд"
+
+#: includes/admin/class-setup-wizard.php:813
+#: includes/admin/meta/class-meta.php:42
+#: includes/admin/settings/register-settings.php:1413
+msgid "Select One"
+msgstr "Оберіть єдиний"
+
+#: includes/admin/class-welcome.php:248
+msgid "for the about page"
+msgstr "для сторінки Про Нас"
+
+#: includes/admin/class-welcome.php:252
+msgid "for the contact page"
+msgstr "для сторінки Контакти"
+
+#: includes/admin/class-welcome.php:252
+msgid "ContactPage"
+msgstr "Контактна сторінка"
+
+#: includes/admin/class-welcome.php:248
+msgid "AboutPage"
+msgstr "About Page"
+
+#: includes/admin/class-setup-wizard.php:597
+#: includes/admin/class-setup-wizard.php:600
+#: includes/admin/settings/register-settings.php:516
+msgid "About Page"
+msgstr "Сторінка «Про нас»"
+
+#: includes/admin/class-setup-wizard.php:607
+#: includes/admin/class-setup-wizard.php:610
+#: includes/admin/settings/register-settings.php:523
+msgid "Contact Page"
+msgstr "Сторінка Контакти"
+
+#: includes/admin/class-welcome.php:307
+msgid "Automatically add AudioObject to oEmbed"
+msgstr "Автоматично додати AudioObject до oEmbed"
+
+#: includes/admin/class-welcome.php:308
+msgid "Schema allow you to enable AudioObject markup automatically whenever oEmbed is called on your page."
+msgstr "Schema дозволяє автоматично вмикати розмітку AudioObject, коли oEmbed викликається на вашій сторінці."
+
+#: includes/admin/class-welcome.php:305
+msgid "Supported oEmbed videos: Dailymotion, TED, Vimeo, VideoPress, Vine, YouTube."
+msgstr "Підтримувані відео: Dailymotion, TED, Vimeo, VideoPress, Vine, YouTube."
+
+#: includes/extensions/audio-object.php:37
+msgid "Select audio markup type."
+msgstr "Виберіть тип аудіорозмітки."
+
+#: includes/admin/meta.php:122 includes/extensions/audio-object.php:100
+#: includes/extensions/video-object.php:100
+msgid "Title"
+msgstr "Заголовок"
+
+#: includes/extensions/video-object.php:101
+msgid "Video title"
+msgstr "Заголовок для Відео"
+
+#: includes/extensions/audio-object.php:95
+msgid "You have enabled AudioObject, if you see an error in the <a target=\"_blank\" href=\"https://search.google.com/structured-data/testing-tool\">testing tool</a>, use the fields below to fill the missing fields, correct markup errors, and add additional details about the audio embedded in your content editor."
+msgstr "Ви включили AudioObject, якщо ви бачите помилку в <a target=\"_blank\" href=\"https://search.google.com/structured-data/testing-tool\"> інструменті тестування </a>, використовуйте поля нижче, щоб заповнити відсутні поля, правильні помилки розмітки та додавати додаткові відомості про звук, вбудований у ваш редактор вмісту."
+
+#: includes/admin/post-type/schema-wp-submit.php:111
+msgid "Save "
+msgstr "Зберегти"
+
+#: includes/admin/post-type/schema-wp-submit.php:104
+msgid "Save"
+msgstr "Зберегти"
+
+#: includes/admin/post-type/schema-wp-submit.php:103
+msgid "Publish"
+msgstr "Опублікувати"
+
+#: includes/admin/post-type/schema-post-type.php:97
+msgid "Schema created."
+msgstr "Schema створено."
+
+#: includes/admin/post-type/schema-wp-submit.php:110
+msgid "Update "
+msgstr "Оновлення"
+
+#: includes/admin/post-type/schema-wp-submit.php:38
+msgid "%s"
+msgstr "%s"
+
+#: includes/admin/post-type/schema-wp-ajax.php:95
+msgid "You must select at least one post type!"
+msgstr "Ви повинні вибрати принаймні один тип публікації!"
+
+#: includes/admin/post-type/schema-post-type.php:172
+msgid "Create Schema"
+msgstr "Створити Schema"
+
+#: includes/admin/post-type/schema-post-type.php:99
+msgid "Schema added."
+msgstr "Schema добавлено."
+
+#: includes/admin/class-welcome.php:348
+msgid "Schema markup is code (semantic vocabulary) that you put on your website to help the search engines return more informative results for users. So, Schema is not just for SEO reasons, it’s also for the benefit of the searcher."
+msgstr "Розмітка Schema - це код (семантичний словник), який ви розміщуєте на своєму веб-сайті, щоб допомогти пошуковим системам отримувати більш інформативні результати для користувачів. Отже, схема не тільки з причин SEO, це також користь для шукаючого користувача."
+
+#: includes/admin/class-welcome.php:347
+msgid "What is Schema markup?"
+msgstr "Що таке Schema-маркування?"
+
+#: includes/admin/class-welcome.php:299
+msgid "Also, you can set Schema to work on specific post categories."
+msgstr "Крім того, ви можете встановити Schema для роботи з певними Категоріями Записів."
+
+#: includes/admin/post-type/schema-wp-submit.php:90
+msgid "Delete Permanently"
+msgstr "Видалити остаточно"
+
+#: includes/admin/post-type/schema-wp-submit.php:92
+msgid "Move to Trash"
+msgstr "Видалити"
+
+#: includes/admin/class-welcome.php:256
+msgid "author archive"
+msgstr "авторський архів"
+
+#: includes/admin/class-welcome.php:256
+msgid "Person"
+msgstr "Приватна особа"
+
+#: includes/admin/class-welcome.php:217
+msgid "Report"
+msgstr "Звіт"
+
+#: includes/install.php:88
+msgid "Page"
+msgstr "Сторінка"
+
+#: includes/install.php:45
+msgid "Post"
+msgstr "Запис"
+
+#: includes/admin/class-setup-wizard.php:424
+#: includes/admin/class-setup-wizard.php:623
+#: includes/admin/settings/register-settings.php:268
+#: includes/admin/settings/register-settings.php:323
+msgid "Logo guidelines"
+msgstr "Рекомендації щодо логотипів"
+
+#: includes/admin/post-type/schema-post-type.php:118
+msgid "Preview schema"
+msgstr "Попередній огляд schema"
+
+#: includes/admin/post-type/schema-post-type.php:111
+msgid "View schema"
+msgstr "Перегляд schema"
+
+#: includes/admin/post-type/schema-post-type.php:105
+msgid "Schema draft updated."
+msgstr "Оновлено Schema проекту."
+
+#. translators: Publish box date format, see http://php.net/date
+#: includes/admin/post-type/schema-post-type.php:103
+msgid "M j, Y @ G:i"
+msgstr "M j, Y @ G:i"
+
+#: includes/admin/post-type/schema-post-type.php:94
+#: includes/admin/post-type/schema-post-type.php:98
+msgid "Schema saved."
+msgstr "Schema збережено."
+
+#. translators: %s: date and time of the revision
+#: includes/admin/post-type/schema-post-type.php:96
+msgid "Schema restored to revision from %s"
+msgstr "Schema відновлена для перегляду %s"
+
+#: includes/admin/post-type/schema-post-type.php:93
+msgid "Custom field deleted."
+msgstr "Спеціальне поле видалено."
+
+#: includes/admin/post-type/schema-post-type.php:92
+msgid "Custom field updated."
+msgstr "Спеціальне поле оновлено."
+
+#: includes/admin/post-type/schema-post-type.php:91
+msgid "Schema updated."
+msgstr "Schema оновлено."
+
+#: includes/admin/meta.php:161 includes/admin/meta.php:223
+#: includes/extensions/audio-object.php:121
+#: includes/extensions/video-object.php:121
+msgid "Description"
+msgstr "Опис"
+
+#: includes/admin/post-type/schema-post-type.php:38
+msgid "No schema found in Trash."
+msgstr "У кошику немає schema."
+
+#: includes/admin/post-type/schema-post-type.php:36
+msgid "Parent Schemas:"
+msgstr "Батьківська Schemas:"
+
+#: includes/admin/post-type/schema-post-type.php:35
+msgid "Search Schemas"
+msgstr "Пошук Schemas"
+
+#: includes/admin/post-type/schema-post-type.php:34
+msgid "All Schemas"
+msgstr "Всі Schemas"
+
+#: includes/admin/post-type/schema-post-type.php:33
+msgid "View Schema"
+msgstr "Перегляд Schema"
+
+#: includes/admin/post-type/schema-post-type.php:32
+msgid "Edit Schema"
+msgstr "Редагувати Schema"
+
+#: includes/admin/post-type/schema-post-type.php:31
+msgid "New Schema"
+msgstr "Нова Schema"
+
+#: includes/admin/post-type/schema-post-type.php:30
+msgid "Add New Schema"
+msgstr "Додати нову Schema"
+
+#: includes/admin/post-type/schema-post-type.php:28
+msgctxt "add new on admin bar"
+msgid "Schema"
+msgstr "Schema"
+
+#: includes/admin/post-type/schema-post-type.php:27
+msgctxt "admin menu"
+msgid "Schema"
+msgstr "Schema"
+
+#: includes/admin/post-type/schema-post-type.php:26
+msgctxt "post type singular name"
+msgid "Schema"
+msgstr "Schema"
+
+#: includes/admin/post-type/schema-post-type.php:25
+msgctxt "post type general name"
+msgid "Schema"
+msgstr "Schema"
+
+#: includes/admin/meta.php:67
+msgid "It is recommended to set type BlogPosting for posts, and leave empty or set to General for page post type"
+msgstr "Рекомендується встановлювати тип BlogPosting для повідомлень, і залишити порожнім або встановити для General для типу повідомлень сторінки"
+
+#: includes/admin/meta.php:66
+msgid "Select more specific article type"
+msgstr "Виберіть більш конкретний тип статті"
+
+#: includes/admin/class-welcome.php:352
+msgid "Structured Data helps search engines to understand what the content is specifically about. Moreover, structured data will allow users to see the value of a website before they visit, via rich snippets, which are rich data that are displayed in the SERP’s."
+msgstr "Структуровані дані допомагають пошуковим системам зрозуміти, про який вміст конкретно йдеться. Крім того, структуровані дані дозволять користувачам бачити вартість веб-сайту, перш ніж вони його відвідають, через багато сніпетів, які є множиною даних, що відображається в SERP."
+
+#: includes/admin/post-type/schema-post-type.php:101
+msgid "Schema scheduled for: <strong>%1$s</strong>."
+msgstr "Schema запланована на: <strong>%1$s</strong>."
+
+#: includes/admin/post-type/schema-post-type.php:37
+msgid "No schema found."
+msgstr "Не знайдено schema."
+
+#: includes/admin/class-welcome.php:350
+msgid "Why is Structured Data so Important?"
+msgstr "Чому Структуровані Дані настільки Важливі?"
+
+#: includes/admin/class-welcome.php:298
+msgid "Now, you can create new schema.org markup types and enable them on post type bases."
+msgstr "Тепер ви можете створювати нові типи розмітки schema.org і вмикати їх на базових типах публікацій."
+
+#: includes/admin/class-welcome.php:297
+msgid "Schema Post Type"
+msgstr "типи публікацій Schema"
+
+#: includes/admin/class-welcome.php:285
+msgid "Using Thesis? The Schema plugin will automatically indicate and use Thesis Post Image is are presented."
+msgstr "Користуєтесь Thesis? Плагін Schema буде автоматично вказувати та використовувати Thesis Post Image."
+
+#: includes/admin/class-welcome.php:284
+msgid "Uses Thesis Theme 2.x Post Image"
+msgstr "Користуйтесь Thesis Theme 2.x Post Image"
+
+#: includes/admin/class-welcome.php:277
+msgid "If you are using the AMP plugin, Schema got you covered!"
+msgstr "Якщо ви користуєтесь плагіном AMP, Schema вам допоможе!"
+
+#: includes/admin/class-welcome.php:276
+msgid "Hello AMP!"
+msgstr "Привіт AMP!"
+
+#: includes/admin/class-welcome.php:271
+msgid "Schema plays nicely  and support themes mentioned below."
+msgstr "Schema прекрасно працює і підтримує теми, наведені нижче."
+
+#: includes/admin/post-type/schema-columns.php:27
+msgid "Schema Type"
+msgstr "Тип Schema"
+
+#: includes/admin/class-welcome.php:260
+msgid "New Schema Type?"
+msgstr "Новий тип Schema?"
+
+#: includes/admin/class-welcome.php:270
+msgid "Integration with Themes and other Plugins"
+msgstr "Інтеграція з темами та іншими плагінами"
+
+#: includes/admin/class-welcome.php:219
+msgid "TechArticle"
+msgstr "Технічна стаття"
+
+#: includes/admin/class-welcome.php:218
+msgid "ScholarlyArticle"
+msgstr "Наукова стаття"
+
+#: includes/admin/class-welcome.php:216
+msgid "NewsArticle"
+msgstr "Стаття новин"
+
+#: includes/admin/class-welcome.php:215 includes/install.php:58
+msgid "BlogPosting"
+msgstr "BlogPosting"
+
+#: includes/admin/class-welcome.php:162
+msgid "What's New"
+msgstr "Що нового"
+
+#: includes/admin/class-welcome.php:209
+msgid "Support More Schema Types"
+msgstr "Підтримка більшої кількості типів Schema"
+
+#: includes/admin/class-welcome.php:210
+msgid "Now, Schema plugin supports more schema.org types."
+msgstr "Тепер плагін Schema підтримує більше типів schema.org."
+
+#: includes/admin/class-welcome.php:273
+msgid "Play nicely with Yoast SEO"
+msgstr "Працюй в задоволення з Yoast SEO"
+
+#: includes/admin/class-welcome.php:372
+msgid "We do our best to provide support we can. If you encounter a problem, report it to <a href=\"https://wordpress.org/support/plugin/schema\">support</a>."
+msgstr "Ми робимо все можливе, щоб забезпечити підтримку, яку ми можемо. Якщо у вас виникли проблеми, повідомте про це <a href=\"https://wordpress.org/support/plugin/schema\">службу підтримки</a>."
+
+#: includes/admin/class-welcome.php:212 includes/admin/meta.php:41
+#: includes/admin/meta.php:42 includes/admin/meta.php:266
+#: includes/install.php:57 includes/install.php:99
+msgid "Article"
+msgstr "Стаття"
+
+#: includes/admin/class-setup-wizard.php:623
+#: includes/admin/settings/register-settings.php:268
+msgid "Publisher Logo should have a wide aspect ratio, not a square icon, it should be no wider than 600px, and no taller than 60px."
+msgstr "Логотип видавця повинен мати широке співвідношення сторін, а не квадратну піктограму, вона повинна бути не більше 600 пікселів і не вище 60 пікселів."
+
+#: includes/admin/post-type/schema-columns.php:51
+msgid "Content"
+msgstr "Вміст"
+
+#: includes/admin/admin-functions.php:163
+msgid "Package Tracking"
+msgstr "Відстеження пакетів"
+
+#: includes/admin/admin-functions.php:161
+msgid "Baggage Tracking"
+msgstr "Відстеження багажу"
+
+#: includes/admin/admin-functions.php:159
+msgid "Credit Card Support"
+msgstr "Підтримка кредитних карток"
+
+#: includes/admin/admin-functions.php:158
+msgid "Reservations"
+msgstr "Бронювання"
+
+#: includes/admin/admin-functions.php:157
+msgid "Sales"
+msgstr "Продажі"
+
+#: includes/admin/admin-functions.php:156
+msgid "Bill Payment"
+msgstr "Оплата рахунків"
+
+#: includes/admin/admin-functions.php:154
+msgid "Technical Support"
+msgstr "Технічна підтримка"
+
+#: includes/misc-functions.php:737
+msgid "Vietnamese Dong"
+msgstr "В'єтнамський Донг"
+
+#: includes/misc-functions.php:735
+msgid "Turkish Lira"
+msgstr "Турецька ліра"
+
+#: includes/misc-functions.php:734
+msgid "Thai Baht"
+msgstr "Тайський бат"
+
+#: includes/misc-functions.php:733
+msgid "Taiwan New Dollars"
+msgstr "Тайванські Нові долари"
+
+#: includes/misc-functions.php:732
+msgid "Swiss Franc"
+msgstr "Швейцарський франк"
+
+#: includes/misc-functions.php:731
+msgid "Swedish Krona"
+msgstr "Шведська крона"
+
+#: includes/misc-functions.php:717
+msgid "South Korean Won"
+msgstr "Південнокорейський вон"
+
+#: includes/misc-functions.php:729
+msgid "Singapore Dollar"
+msgstr "Сінгапурський долар"
+
+#: includes/misc-functions.php:728
+msgid "Russian Ruble"
+msgstr "Російський рубль"
+
+#: includes/misc-functions.php:727
+msgid "Romanian Leu"
+msgstr "Румунський лей"
+
+#: includes/misc-functions.php:726
+msgid "Pounds Sterling"
+msgstr "Фунтів стерлінгів"
+
+#: includes/misc-functions.php:725
+msgid "Polish Zloty"
+msgstr "Польський злотий"
+
+#: includes/misc-functions.php:724
+msgid "Philippine Pesos"
+msgstr "Філіппінські песо"
+
+#: includes/misc-functions.php:723
+msgid "Paraguayan Guaraní"
+msgstr "Парагвайський гуарані"
+
+#: includes/misc-functions.php:722
+msgid "New Zealand Dollar"
+msgstr "Нова Зеландія Долар"
+
+#: includes/misc-functions.php:721
+msgid "Norwegian Krone"
+msgstr "Норвезька крона"
+
+#: includes/misc-functions.php:720
+msgid "Nigerian Naira"
+msgstr "Нігерійська наїра"
+
+#: includes/misc-functions.php:713
+msgid "Nepali Rupee"
+msgstr "Непальська рупія"
+
+#: includes/misc-functions.php:719
+msgid "Mexican Peso"
+msgstr "Мексиканське песо"
+
+#: includes/misc-functions.php:718
+msgid "Malaysian Ringgits"
+msgstr "Малазійські ринггіти"
+
+#: includes/misc-functions.php:716
+msgid "Lao Kip"
+msgstr "Лаоський Кіп"
+
+#: includes/misc-functions.php:715
+msgid "Japanese Yen"
+msgstr "Японська ієна"
+
+#: includes/misc-functions.php:714
+msgid "Israeli Shekel"
+msgstr "Ізраїльський шекель"
+
+#: includes/misc-functions.php:712
+msgid "Indian Rupee"
+msgstr "Індійська рупія"
+
+#: includes/misc-functions.php:711
+msgid "Indonesia Rupiah"
+msgstr "Індонезійська рупія"
+
+#: includes/misc-functions.php:709
+msgid "Hungarian Forint"
+msgstr "Угорський форинт"
+
+#: includes/misc-functions.php:707
+msgid "Hong Kong Dollar"
+msgstr "Гонконгський долар"
+
+#: includes/misc-functions.php:738
+msgid "Egyptian Pound"
+msgstr "Єгипетський фунт"
+
+#: includes/misc-functions.php:705
+msgid "Dominican Peso"
+msgstr "Домініканський песо"
+
+#: includes/misc-functions.php:704
+msgid "Danish Krone"
+msgstr "Датська Крона"
+
+#: includes/misc-functions.php:703
+msgid "Czech Koruna"
+msgstr "Чеська крона"
+
+#: includes/misc-functions.php:702
+msgid "Colombian Peso"
+msgstr "Колумбійське песо"
+
+#: includes/misc-functions.php:701
+msgid "Chinese Yuan"
+msgstr "Китайський юань"
+
+#: includes/misc-functions.php:700
+msgid "Chilean Peso"
+msgstr "Чилійський песо"
+
+#: includes/misc-functions.php:699
+msgid "Canadian Dollars"
+msgstr "Канадські долари"
+
+#: includes/misc-functions.php:698
+msgid "Bulgarian Lev"
+msgstr "Болгарський лев"
+
+#: includes/misc-functions.php:697
+msgid "Brazilian Real"
+msgstr "Бразильський Реал"
+
+#: includes/misc-functions.php:696
+msgid "Bangladeshi Taka"
+msgstr "Бангладеш Така"
+
+#: includes/misc-functions.php:695
+msgid "Australian Dollars"
+msgstr "Австралійські долари"
+
+#: includes/misc-functions.php:706
+msgid "Euros"
+msgstr "Євро"
+
+#: includes/misc-functions.php:736
+msgid "US Dollars"
+msgstr "Долари США"
+
+#: includes/admin/settings/contextual-help.php:50
+#: includes/admin/settings/register-settings.php:831
+msgid "Search Results"
+msgstr "Результати пошуку"
+
+#: includes/admin/settings/contextual-help.php:44
+#: includes/admin/settings/register-settings.php:765
+msgid "Knowledge Graph"
+msgstr "Knowledge Graph"
+
+#: includes/admin/class-setup-wizard.php:136
+#: includes/admin/class-welcome.php:214
+#: includes/admin/settings/contextual-help.php:38
+#: includes/admin/settings/register-settings.php:764
+#: includes/admin/settings/register-settings.php:824
+msgid "General"
+msgstr "Загальне"
+
+#: includes/admin/settings/register-settings.php:1302
+#: includes/admin/settings/register-settings.php:1336
+msgid "Upload File"
+msgstr "Завантажити файл"
+
+#: includes/admin/settings/register-settings.php:565
+msgid "Check this box if you would like Schema to completely remove all of its data when uninstalling via Plugins > Delete."
+msgstr "Поставте цей прапорець, якщо ви хочете, щоб Schema повністю видаляла всі її дані, коли видаляється за допомогою Плагіни > Видалити."
+
+#: includes/admin/settings/register-settings.php:564
+msgid "Delete Data on Uninstall?"
+msgstr "Видалити дані про видалення?"
+
+#: includes/admin/settings/register-settings.php:478
+msgid "Site Alternate Name"
+msgstr "Альтернативна назва сайту"
+
+#: includes/admin/settings/register-settings.php:470
+msgid "Site Name"
+msgstr "Назва сайту"
+
+#: includes/admin/settings/register-settings.php:464
+msgid "Tell Google to show your site name in search results."
+msgstr "Скажіть Google, щоб показав назву вашого сайту в результатах пошуку."
+
+#: includes/admin/settings/register-settings.php:463
+msgid "Enable Site Name?"
+msgstr "Включити назву сайту?"
+
+#: includes/admin/settings/register-settings.php:455
+msgid "Tell Google to show a Sitelinks search box."
+msgstr "Скажіть Google, щоб показав поле посилань на сайт у пошуку."
+
+#: includes/admin/settings/register-settings.php:454
+msgid "Enable Sitelinks Search Box?"
+msgstr "Увімкнути поле посилань на сайт у пошуку?"
+
+#: includes/admin/class-setup-wizard.php:564
+#: includes/admin/class-setup-wizard.php:567
+#: includes/admin/settings/register-settings.php:412
+msgid "Tumblr"
+msgstr "Tumblr"
+
+#: includes/admin/class-setup-wizard.php:552
+#: includes/admin/class-setup-wizard.php:555
+#: includes/admin/settings/register-settings.php:404
+msgid "SoundCloud"
+msgstr "SoundCloud"
+
+#: includes/admin/class-setup-wizard.php:540
+#: includes/admin/class-setup-wizard.php:543
+#: includes/admin/settings/register-settings.php:396
+msgid "Pinterest"
+msgstr "Pinterest"
+
+#: includes/admin/class-setup-wizard.php:516
+#: includes/admin/settings/register-settings.php:381
+msgid "LinkedIn"
+msgstr "LinkedIn"
+
+#: includes/admin/class-setup-wizard.php:504
+#: includes/admin/class-setup-wizard.php:507
+#: includes/admin/settings/register-settings.php:373
+msgid "YouTube"
+msgstr "YouTube"
+
+#: includes/admin/class-setup-wizard.php:492
+#: includes/admin/class-setup-wizard.php:495
+#: includes/admin/settings/register-settings.php:365
+msgid "Instagram"
+msgstr "Instagram"
+
+#: includes/admin/class-setup-wizard.php:480
+#: includes/admin/class-setup-wizard.php:483
+#: includes/admin/settings/register-settings.php:357
+msgid "Google+"
+msgstr "Google+"
+
+#: includes/admin/class-setup-wizard.php:468
+#: includes/admin/class-setup-wizard.php:471
+#: includes/admin/settings/register-settings.php:349
+msgid "Twitter"
+msgstr "Twitter"
+
+#: includes/admin/class-setup-wizard.php:456
+#: includes/admin/class-setup-wizard.php:459
+#: includes/admin/settings/register-settings.php:341
+msgid "Facebook"
+msgstr "Facebook"
+
+#: includes/admin/settings/register-settings.php:424
+msgid "Contact Type"
+msgstr "Тип контакту"
+
+#: includes/admin/settings/register-settings.php:432
+msgid "Telephone"
+msgstr "Телефон"
+
+#: includes/admin/settings/register-settings.php:833
+msgid "Corporate Contacts"
+msgstr "Корпоративні контакти"
+
+#: includes/admin/class-setup-wizard.php:423
+#: includes/admin/settings/register-settings.php:322
+msgid "Logo"
+msgstr "Логотип"
+
+#: includes/admin/settings/register-settings.php:830
+msgid "Organization Info"
+msgstr "Інформація про організацію"
+
+#: includes/admin/class-welcome.php:423
+msgid "View %s"
+msgstr "Переглянути %s"
+
+#: includes/admin/class-welcome.php:396
+msgid "Here, we will be listing some of the faces that have helped build Schema."
+msgstr "Тут ми будемо висвітлювати деякі особистості, які допомогли створити Schema."
+
+#: includes/admin/class-welcome.php:391
+msgid "Thank you for updating to the latest version!"
+msgstr "Дякуємо за оновлення до останньої версії!"
+
+#: includes/admin/class-welcome.php:371
+msgid "Support"
+msgstr "Підтримка"
+
+#: includes/admin/class-welcome.php:363
+msgid "Need Help?"
+msgstr "Потрібна допомога?"
+
+#: includes/admin/class-welcome.php:351
+msgid "Structured Data can help you to send the right signals to search engines about your business and content."
+msgstr "Структуровані дані можуть допомогти вам надсилати правильні сигнали пошуковим системам про ваш бізнес і вміст."
+
+#: includes/admin/class-welcome.php:342
+msgid "Overview"
+msgstr "Огляд"
+
+#: includes/admin/class-welcome.php:339
+msgid "Hang on! We are going to add more schema integration and cool features to Schema plugin."
+msgstr "Заждіть! Ми збираємось додати додаткові схеми інтеграції та класні функції до плагіна Schema."
+
+#: includes/admin/class-welcome.php:187
+msgid "Thank you for installing Schema. The best Schema.org plugin for WordPress."
+msgstr "Дякую за встановлення Schema. Найкращий плагін Schema.org для WordPress."
+
+#: includes/admin/class-welcome.php:266 includes/admin/class-welcome.php:355
+msgid "Go To Schema Settings"
+msgstr "Перейдіть до налаштувань Schema"
+
+#: includes/admin/class-welcome.php:190 includes/admin/class-welcome.php:335
+#: includes/admin/class-welcome.php:392
+msgid "Version %s"
+msgstr "Версія %s"
+
+#: includes/admin/class-welcome.php:334
+msgid "Thank you for installing Schema. The best schema.org plugin for WordPress."
+msgstr "Дякую за встановлення Schema. Найкращий плагін schema.org для WordPress."
+
+#: includes/admin/class-welcome.php:186 includes/admin/class-welcome.php:333
+#: includes/admin/class-welcome.php:390
+msgid "Welcome to Schema v%s"
+msgstr "Ласкаво просимо до Schema v%s"
+
+#: includes/admin/class-welcome.php:70 includes/admin/class-welcome.php:71
+msgid "The people that build Schema"
+msgstr "Люди, які створюють Schema"
+
+#: includes/admin/class-welcome.php:61 includes/admin/class-welcome.php:62
+msgid "Getting started with Schema"
+msgstr "Почнемо з Schema"
+
+#: includes/admin/class-welcome.php:52 includes/admin/class-welcome.php:53
+msgid "What's new in Schema"
+msgstr "Що нового в Schema"
+
+#: includes/admin/class-notices.php:53
+#: includes/admin/updater/class-license-handler.php:319
+#: includes/admin/updater/class-updater.php:471
+msgid "Error"
+msgstr "Помилка"
+
+#: includes/admin/class-notices.php:53
+msgid "Security check failed"
+msgstr "Перевірка безпеки не виконана"
+
+#: includes/admin/class-notices.php:32
+msgid "Settings successfully imported"
+msgstr "Налаштування успішно імпортовано"
+
+#: includes/admin/class-notices.php:20
+#: includes/admin/settings/register-settings.php:660
+msgid "Settings updated."
+msgstr "Налаштування оновлено."
+
+#: includes/admin/class-menu.php:40
+msgid "Settings"
+msgstr "Налаштування"
+
+#: includes/admin/class-menu.php:39 includes/admin/meta.php:265
+msgid "Schema Settings"
+msgstr "Налаштування Schema"
+
+#: includes/admin/class-setup-wizard.php:318
+msgid "Welcome to Schema!"
+msgstr "Ласкаво просимо до Schema!"
+
+#: includes/admin/class-welcome.php:169
+msgid "Credits"
+msgstr "Подяки"
+
+#: includes/admin/class-setup-wizard.php:406
+#: includes/admin/class-setup-wizard.php:409
+#: includes/admin/post-type/schema-columns.php:19
+#: includes/admin/settings/register-settings.php:304
+msgid "Name"
+msgstr "Ім'я"
+
+#: includes/admin/class-welcome.php:165
+msgid "Getting Started"
+msgstr "Почати"
+
+#: includes/admin/admin-functions.php:155
+msgid "Billing Support"
+msgstr "Підтримка виставлення рахунків"
+
+#: includes/admin/admin-functions.php:160
+msgid "Emergency"
+msgstr "Критичне становище"
+
+#: includes/admin/admin-functions.php:162
+msgid "Roadside Assistance"
+msgstr "Дорожня допомога"
+
+#: includes/admin/admin-functions.php:153
+msgid "Customer Support"
+msgstr "Клієнтська підтримка"
+
+#: includes/admin/class-setup-wizard.php:141
+#: includes/admin/class-setup-wizard.php:447
+#: includes/admin/settings/register-settings.php:335
+#: includes/admin/settings/register-settings.php:832
+msgid "Social Profiles"
+msgstr "Профілі соціальних мереж"
+
+#. Author URI of the plugin
+msgid "http://zebida.com"
+msgstr "http://zebida.com"
+
+#. Author of the plugin
+msgid "Hesham"
+msgstr "Hesham"
+
+#. Description of the plugin
+msgid "The next generation of Structured Data."
+msgstr "Наступне покоління структурованих даних."
+
+#. Plugin URI of the plugin
+msgid "https://schema.press"
+msgstr "https://schema.press"
+
+#. Plugin Name of the plugin
+#: includes/admin/class-feedback.php:293 includes/admin/class-menu.php:30
+#: includes/admin/class-menu.php:31 includes/admin/meta-tax.php:25
+#: includes/admin/meta.php:128 includes/admin/settings/display-settings.php:65
+#: includes/extensions/post-meta-generator.php:160
+msgid "Schema"
+msgstr "Schema"
+
+#: schema.php:149
+msgid "Your version of PHP is below the minimum version of PHP required by Schema plugin. Please contact your host and request that your version be upgraded to 5.4 or later."
+msgstr "Ваша версія PHP нижча за мінімальну версію PHP, необхідну плагіну Schema. Будь ласка, зв'яжіться з вашим хостом і попросіть про оновлення вашої версії до версії 5.4 або пізнішої версії."

@@ -1,0 +1,29 @@
+.dashicons-pricing-table:before {
+	font-family: FontAwesome;
+	content: "\f155";
+}
+.dashicons-cutlery:before {
+	font-family: FontAwesome;
+	content: "\f0f5";
+}
+.dashicons-clock:before {
+	font-family: FontAwesome;
+	content: "\f017";
+}
+.select2-dropdown {
+	z-index: 100000 !important;
+}
+
+.widget-image-field {
+	display: flex;
+
+}
+
+.widget-image-field input {
+	flex-grow: 1;
+}
+
+.widget-image-field button {
+	flex-shrink: 0;
+	margin-left: 10px !important;
+}
